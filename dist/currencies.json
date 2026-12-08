@@ -9,9 +9,9 @@
  {
   "code": "AFN",
   "name": "Afghan afghani",
-  "icon": "currency-af",
-  "coin": "coin-af",
-  "banknote": "banknote-af"
+  "icon": "afghani",
+  "coin": "coin-afghani",
+  "banknote": "banknote-afghani"
  },
  {
   "code": "ALL",
@@ -23,9 +23,9 @@
  {
   "code": "AMD",
   "name": "Armenian dram",
-  "icon": "currency-amd",
-  "coin": null,
-  "banknote": null
+  "icon": "dram",
+  "coin": "coin-dram",
+  "banknote": "banknote-dram"
  },
  {
   "code": "AOA",
@@ -79,9 +79,9 @@
  {
   "code": "BDT",
   "name": "Bangladeshi taka",
-  "icon": "currency-tk",
-  "coin": "coin-tk",
-  "banknote": "banknote-tk"
+  "icon": "taka",
+  "coin": "coin-taka",
+  "banknote": "banknote-taka"
  },
  {
   "code": "BHD",
@@ -422,9 +422,9 @@
  {
   "code": "IRR",
   "name": "Iranian rial",
-  "icon": "currency-irr",
-  "coin": "coin-irr",
-  "banknote": "banknote-irr"
+  "icon": "rial",
+  "coin": "coin-rial",
+  "banknote": "banknote-rial"
  },
  {
   "code": "ISK",
@@ -471,9 +471,9 @@
  {
   "code": "KHR",
   "name": "Cambodian riel",
-  "icon": "currency-khr",
-  "coin": null,
-  "banknote": "banknote-khr"
+  "icon": "riel",
+  "coin": "coin-riel",
+  "banknote": "banknote-riel"
  },
  {
   "code": "KMF",
@@ -702,9 +702,9 @@
  {
   "code": "OMR",
   "name": "Omani rial",
-  "icon": "currency-omr",
-  "coin": null,
-  "banknote": null
+  "icon": "rial",
+  "coin": "coin-rial",
+  "banknote": "banknote-rial"
  },
  {
   "code": "PAB",
@@ -793,9 +793,9 @@
  {
   "code": "SAR",
   "name": "Saudi riyal",
-  "icon": "currency-sar",
-  "coin": null,
-  "banknote": "banknote-sar"
+  "icon": "riyal-saudi",
+  "coin": "coin-riyal-saudi",
+  "banknote": "banknote-riyal-saudi"
  },
  {
   "code": "SBD",
@@ -1059,9 +1059,9 @@
  {
   "code": "YER",
   "name": "Yemeni rial",
-  "icon": "currency-yer",
-  "coin": null,
-  "banknote": "banknote-yer"
+  "icon": "rial",
+  "coin": "coin-rial",
+  "banknote": "banknote-rial"
  },
  {
   "code": "ZAR",

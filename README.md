@@ -3,7 +3,7 @@
 Free, open-source icons drawn on a 24px grid with a 2px stroke, in **line**, **solid** and **duotone**.
 MIT licensed: use them in anything, commercial included, no credit required.
 
-> Proof of concept: 687 icon names and 1,767 SVG files, including every active world currency.
+> Proof of concept: 688 icon names and 1,774 SVG files, including every active world currency.
 
 ## Use
 
@@ -26,9 +26,9 @@ Every icon is a component named `<Name><Style>Icon`. Line has no style suffix.
 All 153 active ISO 4217 currencies are covered, plus Bitcoin and the generic currency sign ¤.
 Each one comes three ways: the bare sign, `coin-*` and `banknote-*`.
 
-- **Own sign, hand-drawn:** ₦ naira, $, €, £, ¥, ₹, ₽, ₩, ₪, ₫, ₱, ₴, ₸, ₺, ₼, ₾, ₡, ₲, ₵, ₭, ₮, ฿, ƒ, ₿ and the new UAE dirham sign.
+- **Own sign, hand-drawn:** ₦ naira, $, €, £, ¥, ₹, ₽, ₩, ₪, ₫, ₱, ₴, ₸, ₺, ₼, ₾, ₡, ₲, ₵, ₭, ₮, ฿, ƒ, ₿, ৳ taka, ៛ riel, ֏ dram, ؋ afghani, ﷼ rial, the 2025 Saudi riyal sign and the new UAE dirham sign.
 - **Latin abbreviation:** KSh, zł, R$, Kč, kr, RM, Rp and others, set in the icon stroke font.
-- **ISO code:** currencies whose sign is in a non-Latin script that isn't drawn yet, such as SAR, OMR, IRR and KHR.
+- **ISO code:** IQD, KGS and UZS, which have no widely supported sign yet.
 - Currencies that share a sign share an icon. `dollar` covers USD, CAD, AUD, MXN and 26 more.
   Search by ISO code, currency name or country: `NGN`, `naira` and `Nigeria` all find `naira`.
 - `dist/currencies.json` maps every ISO code to its icon names:

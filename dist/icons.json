@@ -6128,7 +6128,7 @@
   ]
  },
  {
-  "name": "currency-af",
+  "name": "afghani",
   "category": "Currency",
   "tags": [
    "AFN",
@@ -6144,7 +6144,7 @@
   ]
  },
  {
-  "name": "coin-af",
+  "name": "coin-afghani",
   "category": "Currency",
   "tags": [
    "AFN",
@@ -6162,7 +6162,7 @@
   ]
  },
  {
-  "name": "banknote-af",
+  "name": "banknote-afghani",
   "category": "Currency",
   "tags": [
    "AFN",
@@ -6259,7 +6259,7 @@
   ]
  },
  {
-  "name": "currency-amd",
+  "name": "dram",
   "category": "Currency",
   "tags": [
    "AMD",
@@ -6272,6 +6272,42 @@
   "kind": "base",
   "styles": [
    "line"
+  ]
+ },
+ {
+  "name": "coin-dram",
+  "category": "Currency",
+  "tags": [
+   "AMD",
+   "Armenian dram",
+   "Armenia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-dram",
+  "category": "Currency",
+  "tags": [
+   "AMD",
+   "Armenian dram",
+   "Armenia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
   ]
  },
  {
@@ -6874,7 +6910,7 @@
   ]
  },
  {
-  "name": "currency-tk",
+  "name": "taka",
   "category": "Currency",
   "tags": [
    "BDT",
@@ -6890,7 +6926,7 @@
   ]
  },
  {
-  "name": "coin-tk",
+  "name": "coin-taka",
   "category": "Currency",
   "tags": [
    "BDT",
@@ -6908,7 +6944,7 @@
   ]
  },
  {
-  "name": "banknote-tk",
+  "name": "banknote-taka",
   "category": "Currency",
   "tags": [
    "BDT",
@@ -8663,12 +8699,18 @@
   ]
  },
  {
-  "name": "currency-irr",
+  "name": "rial",
   "category": "Currency",
   "tags": [
    "IRR",
    "Iranian rial",
    "Iran",
+   "OMR",
+   "Omani rial",
+   "Oman",
+   "YER",
+   "Yemeni rial",
+   "Yemen",
    "money",
    "currency"
   ],
@@ -8679,12 +8721,18 @@
   ]
  },
  {
-  "name": "coin-irr",
+  "name": "coin-rial",
   "category": "Currency",
   "tags": [
    "IRR",
    "Iranian rial",
    "Iran",
+   "OMR",
+   "Omani rial",
+   "Oman",
+   "YER",
+   "Yemeni rial",
+   "Yemen",
    "money",
    "currency"
   ],
@@ -8697,12 +8745,18 @@
   ]
  },
  {
-  "name": "banknote-irr",
+  "name": "banknote-rial",
   "category": "Currency",
   "tags": [
    "IRR",
    "Iranian rial",
    "Iran",
+   "OMR",
+   "Omani rial",
+   "Oman",
+   "YER",
+   "Yemeni rial",
+   "Yemen",
    "money",
    "currency"
   ],
@@ -8817,7 +8871,7 @@
   ]
  },
  {
-  "name": "currency-khr",
+  "name": "riel",
   "category": "Currency",
   "tags": [
    "KHR",
@@ -8833,7 +8887,25 @@
   ]
  },
  {
-  "name": "banknote-khr",
+  "name": "coin-riel",
+  "category": "Currency",
+  "tags": [
+   "KHR",
+   "Cambodian riel",
+   "Cambodia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-riel",
   "category": "Currency",
   "tags": [
    "KHR",
@@ -9878,22 +9950,6 @@
   ]
  },
  {
-  "name": "currency-omr",
-  "category": "Currency",
-  "tags": [
-   "OMR",
-   "Omani rial",
-   "Oman",
-   "money",
-   "currency"
-  ],
-  "base": null,
-  "kind": "base",
-  "styles": [
-   "line"
-  ]
- },
- {
   "name": "currency-b-slash",
   "category": "Currency",
   "tags": [
@@ -10378,7 +10434,7 @@
   ]
  },
  {
-  "name": "currency-sar",
+  "name": "riyal-saudi",
   "category": "Currency",
   "tags": [
    "SAR",
@@ -10394,7 +10450,25 @@
   ]
  },
  {
-  "name": "banknote-sar",
+  "name": "coin-riyal-saudi",
+  "category": "Currency",
+  "tags": [
+   "SAR",
+   "Saudi riyal",
+   "Saudi Arabia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-riyal-saudi",
   "category": "Currency",
   "tags": [
    "SAR",
@@ -11407,40 +11481,6 @@
    "French Polynesia",
    "New Caledonia",
    "Wallis and Futuna",
-   "money",
-   "currency"
-  ],
-  "base": null,
-  "kind": "base",
-  "styles": [
-   "line",
-   "solid",
-   "duotone"
-  ]
- },
- {
-  "name": "currency-yer",
-  "category": "Currency",
-  "tags": [
-   "YER",
-   "Yemeni rial",
-   "Yemen",
-   "money",
-   "currency"
-  ],
-  "base": null,
-  "kind": "base",
-  "styles": [
-   "line"
-  ]
- },
- {
-  "name": "banknote-yer",
-  "category": "Currency",
-  "tags": [
-   "YER",
-   "Yemeni rial",
-   "Yemen",
    "money",
    "currency"
   ],
