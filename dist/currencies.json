@@ -1,0 +1,1087 @@
+[
+ {
+  "code": "AED",
+  "name": "UAE dirham",
+  "icon": "dirham",
+  "coin": "coin-dirham",
+  "banknote": "banknote-dirham"
+ },
+ {
+  "code": "AFN",
+  "name": "Afghan afghani",
+  "icon": "currency-af",
+  "coin": "coin-af",
+  "banknote": "banknote-af"
+ },
+ {
+  "code": "ALL",
+  "name": "Albanian lek",
+  "icon": "currency-l",
+  "coin": "coin-l",
+  "banknote": "banknote-l"
+ },
+ {
+  "code": "AMD",
+  "name": "Armenian dram",
+  "icon": "currency-amd",
+  "coin": null,
+  "banknote": null
+ },
+ {
+  "code": "AOA",
+  "name": "Angolan kwanza",
+  "icon": "currency-kz",
+  "coin": "coin-kz",
+  "banknote": "banknote-kz"
+ },
+ {
+  "code": "ARS",
+  "name": "Argentine peso",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "AUD",
+  "name": "Australian dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "AWG",
+  "name": "Aruban florin",
+  "icon": "florin",
+  "coin": "coin-florin",
+  "banknote": "banknote-florin"
+ },
+ {
+  "code": "AZN",
+  "name": "Azerbaijani manat",
+  "icon": "manat",
+  "coin": "coin-manat",
+  "banknote": "banknote-manat"
+ },
+ {
+  "code": "BAM",
+  "name": "Convertible mark",
+  "icon": "currency-km",
+  "coin": "coin-km",
+  "banknote": "banknote-km"
+ },
+ {
+  "code": "BBD",
+  "name": "Barbadian dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "BDT",
+  "name": "Bangladeshi taka",
+  "icon": "currency-tk",
+  "coin": "coin-tk",
+  "banknote": "banknote-tk"
+ },
+ {
+  "code": "BHD",
+  "name": "Bahraini dinar",
+  "icon": "currency-bd",
+  "coin": "coin-bd",
+  "banknote": "banknote-bd"
+ },
+ {
+  "code": "BIF",
+  "name": "Burundian franc",
+  "icon": "currency-fbu",
+  "coin": null,
+  "banknote": "banknote-fbu"
+ },
+ {
+  "code": "BMD",
+  "name": "Bermudian dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "BND",
+  "name": "Brunei dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "BOB",
+  "name": "Bolivian boliviano",
+  "icon": "currency-bs",
+  "coin": "coin-bs",
+  "banknote": "banknote-bs"
+ },
+ {
+  "code": "BRL",
+  "name": "Brazilian real",
+  "icon": "currency-r-dollar",
+  "coin": "coin-r-dollar",
+  "banknote": "banknote-r-dollar"
+ },
+ {
+  "code": "BSD",
+  "name": "Bahamian dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "BTC",
+  "name": "Bitcoin",
+  "icon": "bitcoin",
+  "coin": "coin-bitcoin",
+  "banknote": "banknote-bitcoin"
+ },
+ {
+  "code": "BTN",
+  "name": "Bhutanese ngultrum",
+  "icon": "currency-nu",
+  "coin": "coin-nu",
+  "banknote": "banknote-nu"
+ },
+ {
+  "code": "BWP",
+  "name": "Botswana pula",
+  "icon": "currency-p",
+  "coin": "coin-p",
+  "banknote": "banknote-p"
+ },
+ {
+  "code": "BYN",
+  "name": "Belarusian ruble",
+  "icon": "currency-br",
+  "coin": "coin-br",
+  "banknote": "banknote-br"
+ },
+ {
+  "code": "BZD",
+  "name": "Belize dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "CAD",
+  "name": "Canadian dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "CDF",
+  "name": "Congolese franc",
+  "icon": "currency-fc",
+  "coin": "coin-fc",
+  "banknote": "banknote-fc"
+ },
+ {
+  "code": "CHF",
+  "name": "Swiss franc",
+  "icon": "currency-fr",
+  "coin": "coin-fr",
+  "banknote": "banknote-fr"
+ },
+ {
+  "code": "CLP",
+  "name": "Chilean peso",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "CNY",
+  "name": "Chinese yuan renminbi",
+  "icon": "yen",
+  "coin": "coin-yen",
+  "banknote": "banknote-yen"
+ },
+ {
+  "code": "COP",
+  "name": "Colombian peso",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "CRC",
+  "name": "Costa Rican colón",
+  "icon": "colon",
+  "coin": "coin-colon",
+  "banknote": "banknote-colon"
+ },
+ {
+  "code": "CUP",
+  "name": "Cuban peso",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "CVE",
+  "name": "Cape Verdean escudo",
+  "icon": "currency-esc",
+  "coin": null,
+  "banknote": "banknote-esc"
+ },
+ {
+  "code": "CZK",
+  "name": "Czech koruna",
+  "icon": "currency-kc",
+  "coin": "coin-kc",
+  "banknote": "banknote-kc"
+ },
+ {
+  "code": "DJF",
+  "name": "Djiboutian franc",
+  "icon": "currency-fdj",
+  "coin": "coin-fdj",
+  "banknote": "banknote-fdj"
+ },
+ {
+  "code": "DKK",
+  "name": "Danish krone",
+  "icon": "currency-kr",
+  "coin": "coin-kr",
+  "banknote": "banknote-kr"
+ },
+ {
+  "code": "DOP",
+  "name": "Dominican peso",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "DZD",
+  "name": "Algerian dinar",
+  "icon": "currency-da",
+  "coin": "coin-da",
+  "banknote": "banknote-da"
+ },
+ {
+  "code": "EGP",
+  "name": "Egyptian pound",
+  "icon": "pound",
+  "coin": "coin-pound",
+  "banknote": "banknote-pound"
+ },
+ {
+  "code": "ERN",
+  "name": "Eritrean nakfa",
+  "icon": "currency-nfk",
+  "coin": null,
+  "banknote": "banknote-nfk"
+ },
+ {
+  "code": "ETB",
+  "name": "Ethiopian birr",
+  "icon": "currency-br",
+  "coin": "coin-br",
+  "banknote": "banknote-br"
+ },
+ {
+  "code": "EUR",
+  "name": "Euro",
+  "icon": "euro",
+  "coin": "coin-euro",
+  "banknote": "banknote-euro"
+ },
+ {
+  "code": "FJD",
+  "name": "Fijian dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "FKP",
+  "name": "Falkland Islands pound",
+  "icon": "pound",
+  "coin": "coin-pound",
+  "banknote": "banknote-pound"
+ },
+ {
+  "code": "GBP",
+  "name": "Pound sterling",
+  "icon": "pound",
+  "coin": "coin-pound",
+  "banknote": "banknote-pound"
+ },
+ {
+  "code": "GEL",
+  "name": "Georgian lari",
+  "icon": "lari",
+  "coin": "coin-lari",
+  "banknote": "banknote-lari"
+ },
+ {
+  "code": "GHS",
+  "name": "Ghanaian cedi",
+  "icon": "cedi",
+  "coin": "coin-cedi",
+  "banknote": "banknote-cedi"
+ },
+ {
+  "code": "GIP",
+  "name": "Gibraltar pound",
+  "icon": "pound",
+  "coin": "coin-pound",
+  "banknote": "banknote-pound"
+ },
+ {
+  "code": "GMD",
+  "name": "Gambian dalasi",
+  "icon": "currency-d",
+  "coin": "coin-d",
+  "banknote": "banknote-d"
+ },
+ {
+  "code": "GNF",
+  "name": "Guinean franc",
+  "icon": "currency-fg",
+  "coin": "coin-fg",
+  "banknote": "banknote-fg"
+ },
+ {
+  "code": "GTQ",
+  "name": "Guatemalan quetzal",
+  "icon": "currency-q",
+  "coin": "coin-q",
+  "banknote": "banknote-q"
+ },
+ {
+  "code": "GYD",
+  "name": "Guyanese dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "HKD",
+  "name": "Hong Kong dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "HNL",
+  "name": "Honduran lempira",
+  "icon": "currency-l",
+  "coin": "coin-l",
+  "banknote": "banknote-l"
+ },
+ {
+  "code": "HTG",
+  "name": "Haitian gourde",
+  "icon": "currency-g",
+  "coin": "coin-g",
+  "banknote": "banknote-g"
+ },
+ {
+  "code": "HUF",
+  "name": "Hungarian forint",
+  "icon": "currency-ft",
+  "coin": "coin-ft",
+  "banknote": "banknote-ft"
+ },
+ {
+  "code": "IDR",
+  "name": "Indonesian rupiah",
+  "icon": "currency-rp",
+  "coin": "coin-rp",
+  "banknote": "banknote-rp"
+ },
+ {
+  "code": "ILS",
+  "name": "Israeli new shekel",
+  "icon": "shekel",
+  "coin": "coin-shekel",
+  "banknote": "banknote-shekel"
+ },
+ {
+  "code": "INR",
+  "name": "Indian rupee",
+  "icon": "rupee-indian",
+  "coin": "coin-rupee-indian",
+  "banknote": "banknote-rupee-indian"
+ },
+ {
+  "code": "IQD",
+  "name": "Iraqi dinar",
+  "icon": "currency-iqd",
+  "coin": "coin-iqd",
+  "banknote": "banknote-iqd"
+ },
+ {
+  "code": "IRR",
+  "name": "Iranian rial",
+  "icon": "currency-irr",
+  "coin": "coin-irr",
+  "banknote": "banknote-irr"
+ },
+ {
+  "code": "ISK",
+  "name": "Icelandic króna",
+  "icon": "currency-kr",
+  "coin": "coin-kr",
+  "banknote": "banknote-kr"
+ },
+ {
+  "code": "JMD",
+  "name": "Jamaican dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "JOD",
+  "name": "Jordanian dinar",
+  "icon": "currency-jd",
+  "coin": "coin-jd",
+  "banknote": "banknote-jd"
+ },
+ {
+  "code": "JPY",
+  "name": "Japanese yen",
+  "icon": "yen",
+  "coin": "coin-yen",
+  "banknote": "banknote-yen"
+ },
+ {
+  "code": "KES",
+  "name": "Kenyan shilling",
+  "icon": "currency-ksh",
+  "coin": null,
+  "banknote": "banknote-ksh"
+ },
+ {
+  "code": "KGS",
+  "name": "Kyrgyz som",
+  "icon": "currency-kgs",
+  "coin": null,
+  "banknote": null
+ },
+ {
+  "code": "KHR",
+  "name": "Cambodian riel",
+  "icon": "currency-khr",
+  "coin": null,
+  "banknote": "banknote-khr"
+ },
+ {
+  "code": "KMF",
+  "name": "Comorian franc",
+  "icon": "currency-cf",
+  "coin": "coin-cf",
+  "banknote": "banknote-cf"
+ },
+ {
+  "code": "KPW",
+  "name": "North Korean won",
+  "icon": "won",
+  "coin": "coin-won",
+  "banknote": "banknote-won"
+ },
+ {
+  "code": "KRW",
+  "name": "South Korean won",
+  "icon": "won",
+  "coin": "coin-won",
+  "banknote": "banknote-won"
+ },
+ {
+  "code": "KWD",
+  "name": "Kuwaiti dinar",
+  "icon": "currency-kd",
+  "coin": "coin-kd",
+  "banknote": "banknote-kd"
+ },
+ {
+  "code": "KYD",
+  "name": "Cayman Islands dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "KZT",
+  "name": "Kazakhstani tenge",
+  "icon": "tenge",
+  "coin": "coin-tenge",
+  "banknote": "banknote-tenge"
+ },
+ {
+  "code": "LAK",
+  "name": "Lao kip",
+  "icon": "kip",
+  "coin": "coin-kip",
+  "banknote": "banknote-kip"
+ },
+ {
+  "code": "LBP",
+  "name": "Lebanese pound",
+  "icon": "pound",
+  "coin": "coin-pound",
+  "banknote": "banknote-pound"
+ },
+ {
+  "code": "LKR",
+  "name": "Sri Lankan rupee",
+  "icon": "currency-rs",
+  "coin": "coin-rs",
+  "banknote": "banknote-rs"
+ },
+ {
+  "code": "LRD",
+  "name": "Liberian dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "LSL",
+  "name": "Lesotho loti",
+  "icon": "currency-l",
+  "coin": "coin-l",
+  "banknote": "banknote-l"
+ },
+ {
+  "code": "LYD",
+  "name": "Libyan dinar",
+  "icon": "currency-ld",
+  "coin": "coin-ld",
+  "banknote": "banknote-ld"
+ },
+ {
+  "code": "MAD",
+  "name": "Moroccan dirham",
+  "icon": "currency-dh",
+  "coin": "coin-dh",
+  "banknote": "banknote-dh"
+ },
+ {
+  "code": "MDL",
+  "name": "Moldovan leu",
+  "icon": "currency-l",
+  "coin": "coin-l",
+  "banknote": "banknote-l"
+ },
+ {
+  "code": "MGA",
+  "name": "Malagasy ariary",
+  "icon": "currency-ar",
+  "coin": "coin-ar",
+  "banknote": "banknote-ar"
+ },
+ {
+  "code": "MKD",
+  "name": "Macedonian denar",
+  "icon": "currency-den",
+  "coin": null,
+  "banknote": "banknote-den"
+ },
+ {
+  "code": "MMK",
+  "name": "Myanmar kyat",
+  "icon": "currency-k",
+  "coin": "coin-k",
+  "banknote": "banknote-k"
+ },
+ {
+  "code": "MNT",
+  "name": "Mongolian tögrög",
+  "icon": "tugrik",
+  "coin": "coin-tugrik",
+  "banknote": "banknote-tugrik"
+ },
+ {
+  "code": "MOP",
+  "name": "Macanese pataca",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "MRU",
+  "name": "Mauritanian ouguiya",
+  "icon": "currency-um",
+  "coin": "coin-um",
+  "banknote": "banknote-um"
+ },
+ {
+  "code": "MUR",
+  "name": "Mauritian rupee",
+  "icon": "currency-rs",
+  "coin": "coin-rs",
+  "banknote": "banknote-rs"
+ },
+ {
+  "code": "MVR",
+  "name": "Maldivian rufiyaa",
+  "icon": "currency-rf",
+  "coin": "coin-rf",
+  "banknote": "banknote-rf"
+ },
+ {
+  "code": "MWK",
+  "name": "Malawian kwacha",
+  "icon": "currency-mk",
+  "coin": "coin-mk",
+  "banknote": "banknote-mk"
+ },
+ {
+  "code": "MXN",
+  "name": "Mexican peso",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "MYR",
+  "name": "Malaysian ringgit",
+  "icon": "currency-rm",
+  "coin": "coin-rm",
+  "banknote": "banknote-rm"
+ },
+ {
+  "code": "MZN",
+  "name": "Mozambican metical",
+  "icon": "currency-mt",
+  "coin": "coin-mt",
+  "banknote": "banknote-mt"
+ },
+ {
+  "code": "NAD",
+  "name": "Namibian dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "NGN",
+  "name": "Nigerian naira",
+  "icon": "naira",
+  "coin": "coin-naira",
+  "banknote": "banknote-naira"
+ },
+ {
+  "code": "NIO",
+  "name": "Nicaraguan córdoba",
+  "icon": "currency-c-dollar",
+  "coin": "coin-c-dollar",
+  "banknote": "banknote-c-dollar"
+ },
+ {
+  "code": "NOK",
+  "name": "Norwegian krone",
+  "icon": "currency-kr",
+  "coin": "coin-kr",
+  "banknote": "banknote-kr"
+ },
+ {
+  "code": "NPR",
+  "name": "Nepalese rupee",
+  "icon": "currency-rs",
+  "coin": "coin-rs",
+  "banknote": "banknote-rs"
+ },
+ {
+  "code": "NZD",
+  "name": "New Zealand dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "OMR",
+  "name": "Omani rial",
+  "icon": "currency-omr",
+  "coin": null,
+  "banknote": null
+ },
+ {
+  "code": "PAB",
+  "name": "Panamanian balboa",
+  "icon": "currency-b-slash",
+  "coin": "coin-b-slash",
+  "banknote": "banknote-b-slash"
+ },
+ {
+  "code": "PEN",
+  "name": "Peruvian sol",
+  "icon": "currency-s-slash",
+  "coin": "coin-s-slash",
+  "banknote": "banknote-s-slash"
+ },
+ {
+  "code": "PGK",
+  "name": "Papua New Guinean kina",
+  "icon": "currency-k",
+  "coin": "coin-k",
+  "banknote": "banknote-k"
+ },
+ {
+  "code": "PHP",
+  "name": "Philippine peso",
+  "icon": "peso-philippine",
+  "coin": "coin-peso-philippine",
+  "banknote": "banknote-peso-philippine"
+ },
+ {
+  "code": "PKR",
+  "name": "Pakistani rupee",
+  "icon": "currency-rs",
+  "coin": "coin-rs",
+  "banknote": "banknote-rs"
+ },
+ {
+  "code": "PLN",
+  "name": "Polish złoty",
+  "icon": "currency-zl",
+  "coin": "coin-zl",
+  "banknote": "banknote-zl"
+ },
+ {
+  "code": "PYG",
+  "name": "Paraguayan guaraní",
+  "icon": "guarani",
+  "coin": "coin-guarani",
+  "banknote": "banknote-guarani"
+ },
+ {
+  "code": "QAR",
+  "name": "Qatari riyal",
+  "icon": "currency-qr",
+  "coin": "coin-qr",
+  "banknote": "banknote-qr"
+ },
+ {
+  "code": "RON",
+  "name": "Romanian leu",
+  "icon": "currency-lei",
+  "coin": "coin-lei",
+  "banknote": "banknote-lei"
+ },
+ {
+  "code": "RSD",
+  "name": "Serbian dinar",
+  "icon": "currency-din",
+  "coin": "coin-din",
+  "banknote": "banknote-din"
+ },
+ {
+  "code": "RUB",
+  "name": "Russian ruble",
+  "icon": "ruble",
+  "coin": "coin-ruble",
+  "banknote": "banknote-ruble"
+ },
+ {
+  "code": "RWF",
+  "name": "Rwandan franc",
+  "icon": "currency-frw",
+  "coin": null,
+  "banknote": null
+ },
+ {
+  "code": "SAR",
+  "name": "Saudi riyal",
+  "icon": "currency-sar",
+  "coin": null,
+  "banknote": "banknote-sar"
+ },
+ {
+  "code": "SBD",
+  "name": "Solomon Islands dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "SCR",
+  "name": "Seychellois rupee",
+  "icon": "currency-rs",
+  "coin": "coin-rs",
+  "banknote": "banknote-rs"
+ },
+ {
+  "code": "SDG",
+  "name": "Sudanese pound",
+  "icon": "pound",
+  "coin": "coin-pound",
+  "banknote": "banknote-pound"
+ },
+ {
+  "code": "SEK",
+  "name": "Swedish krona",
+  "icon": "currency-kr",
+  "coin": "coin-kr",
+  "banknote": "banknote-kr"
+ },
+ {
+  "code": "SGD",
+  "name": "Singapore dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "SHP",
+  "name": "Saint Helena pound",
+  "icon": "pound",
+  "coin": "coin-pound",
+  "banknote": "banknote-pound"
+ },
+ {
+  "code": "SLE",
+  "name": "Sierra Leonean leone",
+  "icon": "currency-le",
+  "coin": "coin-le",
+  "banknote": "banknote-le"
+ },
+ {
+  "code": "SOS",
+  "name": "Somali shilling",
+  "icon": "currency-sh",
+  "coin": "coin-sh",
+  "banknote": "banknote-sh"
+ },
+ {
+  "code": "SRD",
+  "name": "Surinamese dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "SSP",
+  "name": "South Sudanese pound",
+  "icon": "pound",
+  "coin": "coin-pound",
+  "banknote": "banknote-pound"
+ },
+ {
+  "code": "STN",
+  "name": "São Tomé and Príncipe dobra",
+  "icon": "currency-db",
+  "coin": "coin-db",
+  "banknote": "banknote-db"
+ },
+ {
+  "code": "SYP",
+  "name": "Syrian pound",
+  "icon": "pound",
+  "coin": "coin-pound",
+  "banknote": "banknote-pound"
+ },
+ {
+  "code": "SZL",
+  "name": "Swazi lilangeni",
+  "icon": "currency-e",
+  "coin": "coin-e",
+  "banknote": "banknote-e"
+ },
+ {
+  "code": "THB",
+  "name": "Thai baht",
+  "icon": "baht",
+  "coin": "coin-baht",
+  "banknote": "banknote-baht"
+ },
+ {
+  "code": "TJS",
+  "name": "Tajikistani somoni",
+  "icon": "currency-sm",
+  "coin": "coin-sm",
+  "banknote": "banknote-sm"
+ },
+ {
+  "code": "TMT",
+  "name": "Turkmenistan manat",
+  "icon": "currency-m",
+  "coin": "coin-m",
+  "banknote": "banknote-m"
+ },
+ {
+  "code": "TND",
+  "name": "Tunisian dinar",
+  "icon": "currency-dt",
+  "coin": "coin-dt",
+  "banknote": "banknote-dt"
+ },
+ {
+  "code": "TOP",
+  "name": "Tongan paʻanga",
+  "icon": "currency-t-dollar",
+  "coin": "coin-t-dollar",
+  "banknote": "banknote-t-dollar"
+ },
+ {
+  "code": "TRY",
+  "name": "Turkish lira",
+  "icon": "lira",
+  "coin": "coin-lira",
+  "banknote": "banknote-lira"
+ },
+ {
+  "code": "TTD",
+  "name": "Trinidad and Tobago dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "TWD",
+  "name": "New Taiwan dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "TZS",
+  "name": "Tanzanian shilling",
+  "icon": "currency-tsh",
+  "coin": null,
+  "banknote": "banknote-tsh"
+ },
+ {
+  "code": "UAH",
+  "name": "Ukrainian hryvnia",
+  "icon": "hryvnia",
+  "coin": "coin-hryvnia",
+  "banknote": "banknote-hryvnia"
+ },
+ {
+  "code": "UGX",
+  "name": "Ugandan shilling",
+  "icon": "currency-ush",
+  "coin": null,
+  "banknote": "banknote-ush"
+ },
+ {
+  "code": "USD",
+  "name": "United States dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "UYU",
+  "name": "Uruguayan peso",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "UZS",
+  "name": "Uzbekistani som",
+  "icon": "currency-uzs",
+  "coin": null,
+  "banknote": "banknote-uzs"
+ },
+ {
+  "code": "VES",
+  "name": "Venezuelan bolívar",
+  "icon": "currency-bs",
+  "coin": "coin-bs",
+  "banknote": "banknote-bs"
+ },
+ {
+  "code": "VND",
+  "name": "Vietnamese đồng",
+  "icon": "dong",
+  "coin": "coin-dong",
+  "banknote": "banknote-dong"
+ },
+ {
+  "code": "VUV",
+  "name": "Vanuatu vatu",
+  "icon": "currency-vt",
+  "coin": "coin-vt",
+  "banknote": "banknote-vt"
+ },
+ {
+  "code": "WST",
+  "name": "Samoan tālā",
+  "icon": "currency-t",
+  "coin": "coin-t",
+  "banknote": "banknote-t"
+ },
+ {
+  "code": "XAF",
+  "name": "Central African CFA franc",
+  "icon": "currency-cfa",
+  "coin": null,
+  "banknote": "banknote-cfa"
+ },
+ {
+  "code": "XCD",
+  "name": "East Caribbean dollar",
+  "icon": "dollar",
+  "coin": "coin-dollar",
+  "banknote": "banknote-dollar"
+ },
+ {
+  "code": "XCG",
+  "name": "Caribbean guilder",
+  "icon": "currency-cg",
+  "coin": "coin-cg",
+  "banknote": "banknote-cg"
+ },
+ {
+  "code": "XOF",
+  "name": "West African CFA franc",
+  "icon": "currency-cfa",
+  "coin": null,
+  "banknote": "banknote-cfa"
+ },
+ {
+  "code": "XPF",
+  "name": "CFP franc",
+  "icon": "currency-f",
+  "coin": "coin-f",
+  "banknote": "banknote-f"
+ },
+ {
+  "code": "XXX",
+  "name": "Generic currency sign",
+  "icon": "currency",
+  "coin": "coin-currency",
+  "banknote": "banknote-currency"
+ },
+ {
+  "code": "YER",
+  "name": "Yemeni rial",
+  "icon": "currency-yer",
+  "coin": null,
+  "banknote": "banknote-yer"
+ },
+ {
+  "code": "ZAR",
+  "name": "South African rand",
+  "icon": "currency-r",
+  "coin": "coin-r",
+  "banknote": "banknote-r"
+ },
+ {
+  "code": "ZMW",
+  "name": "Zambian kwacha",
+  "icon": "currency-zk",
+  "coin": "coin-zk",
+  "banknote": "banknote-zk"
+ },
+ {
+  "code": "ZWG",
+  "name": "Zimbabwe Gold",
+  "icon": "currency-zig",
+  "coin": "coin-zig",
+  "banknote": "banknote-zig"
+ }
+]

@@ -1,0 +1,11724 @@
+[
+ {
+  "name": "home",
+  "category": "Interface",
+  "tags": [
+   "house",
+   "start"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "home-plus",
+  "category": "Interface",
+  "tags": [
+   "house",
+   "start"
+  ],
+  "base": "home",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "home-minus",
+  "category": "Interface",
+  "tags": [
+   "house",
+   "start"
+  ],
+  "base": "home",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "home-check",
+  "category": "Interface",
+  "tags": [
+   "house",
+   "start"
+  ],
+  "base": "home",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "home-x",
+  "category": "Interface",
+  "tags": [
+   "house",
+   "start"
+  ],
+  "base": "home",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "home-alert",
+  "category": "Interface",
+  "tags": [
+   "house",
+   "start"
+  ],
+  "base": "home",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "search",
+  "category": "Interface",
+  "tags": [
+   "find",
+   "magnifier"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "settings",
+  "category": "Interface",
+  "tags": [
+   "gear",
+   "cog",
+   "preferences"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "sliders",
+  "category": "Interface",
+  "tags": [
+   "controls",
+   "adjust",
+   "filters"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "menu",
+  "category": "Interface",
+  "tags": [
+   "hamburger",
+   "lines"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "x",
+  "category": "Interface",
+  "tags": [
+   "close",
+   "cancel",
+   "remove"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "check",
+  "category": "Interface",
+  "tags": [
+   "done",
+   "tick",
+   "confirm"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "plus",
+  "category": "Interface",
+  "tags": [
+   "add",
+   "new"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "minus",
+  "category": "Interface",
+  "tags": [
+   "subtract",
+   "remove"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "more-horizontal",
+  "category": "Interface",
+  "tags": [
+   "ellipsis",
+   "dots",
+   "overflow"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "more-vertical",
+  "category": "Interface",
+  "tags": [
+   "ellipsis",
+   "dots",
+   "kebab"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bell",
+  "category": "Interface",
+  "tags": [
+   "notification",
+   "alert"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bell-plus",
+  "category": "Interface",
+  "tags": [
+   "notification",
+   "alert"
+  ],
+  "base": "bell",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bell-minus",
+  "category": "Interface",
+  "tags": [
+   "notification",
+   "alert"
+  ],
+  "base": "bell",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bell-check",
+  "category": "Interface",
+  "tags": [
+   "notification",
+   "alert"
+  ],
+  "base": "bell",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bell-x",
+  "category": "Interface",
+  "tags": [
+   "notification",
+   "alert"
+  ],
+  "base": "bell",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bell-alert",
+  "category": "Interface",
+  "tags": [
+   "notification",
+   "alert"
+  ],
+  "base": "bell",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bell-off",
+  "category": "Interface",
+  "tags": [
+   "notification",
+   "alert"
+  ],
+  "base": "bell",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "user",
+  "category": "Interface",
+  "tags": [
+   "person",
+   "account",
+   "profile"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "user-plus",
+  "category": "Interface",
+  "tags": [
+   "person",
+   "account",
+   "profile"
+  ],
+  "base": "user",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "user-minus",
+  "category": "Interface",
+  "tags": [
+   "person",
+   "account",
+   "profile"
+  ],
+  "base": "user",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "user-check",
+  "category": "Interface",
+  "tags": [
+   "person",
+   "account",
+   "profile"
+  ],
+  "base": "user",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "user-x",
+  "category": "Interface",
+  "tags": [
+   "person",
+   "account",
+   "profile"
+  ],
+  "base": "user",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "user-alert",
+  "category": "Interface",
+  "tags": [
+   "person",
+   "account",
+   "profile"
+  ],
+  "base": "user",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "users",
+  "category": "Interface",
+  "tags": [
+   "people",
+   "team",
+   "group"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "users-plus",
+  "category": "Interface",
+  "tags": [
+   "people",
+   "team",
+   "group"
+  ],
+  "base": "users",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "users-minus",
+  "category": "Interface",
+  "tags": [
+   "people",
+   "team",
+   "group"
+  ],
+  "base": "users",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "users-check",
+  "category": "Interface",
+  "tags": [
+   "people",
+   "team",
+   "group"
+  ],
+  "base": "users",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "users-x",
+  "category": "Interface",
+  "tags": [
+   "people",
+   "team",
+   "group"
+  ],
+  "base": "users",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "users-alert",
+  "category": "Interface",
+  "tags": [
+   "people",
+   "team",
+   "group"
+  ],
+  "base": "users",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "eye",
+  "category": "Interface",
+  "tags": [
+   "view",
+   "visible",
+   "show"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "eye-off",
+  "category": "Interface",
+  "tags": [
+   "view",
+   "visible",
+   "show"
+  ],
+  "base": "eye",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "heart",
+  "category": "Interface",
+  "tags": [
+   "like",
+   "love",
+   "favourite"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "heart-plus",
+  "category": "Interface",
+  "tags": [
+   "like",
+   "love",
+   "favourite"
+  ],
+  "base": "heart",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "heart-minus",
+  "category": "Interface",
+  "tags": [
+   "like",
+   "love",
+   "favourite"
+  ],
+  "base": "heart",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "heart-check",
+  "category": "Interface",
+  "tags": [
+   "like",
+   "love",
+   "favourite"
+  ],
+  "base": "heart",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "heart-x",
+  "category": "Interface",
+  "tags": [
+   "like",
+   "love",
+   "favourite"
+  ],
+  "base": "heart",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "heart-alert",
+  "category": "Interface",
+  "tags": [
+   "like",
+   "love",
+   "favourite"
+  ],
+  "base": "heart",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "heart-off",
+  "category": "Interface",
+  "tags": [
+   "like",
+   "love",
+   "favourite"
+  ],
+  "base": "heart",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "star",
+  "category": "Interface",
+  "tags": [
+   "favourite",
+   "rating"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "star-plus",
+  "category": "Interface",
+  "tags": [
+   "favourite",
+   "rating"
+  ],
+  "base": "star",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "star-minus",
+  "category": "Interface",
+  "tags": [
+   "favourite",
+   "rating"
+  ],
+  "base": "star",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "star-check",
+  "category": "Interface",
+  "tags": [
+   "favourite",
+   "rating"
+  ],
+  "base": "star",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "star-x",
+  "category": "Interface",
+  "tags": [
+   "favourite",
+   "rating"
+  ],
+  "base": "star",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "star-alert",
+  "category": "Interface",
+  "tags": [
+   "favourite",
+   "rating"
+  ],
+  "base": "star",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "star-off",
+  "category": "Interface",
+  "tags": [
+   "favourite",
+   "rating"
+  ],
+  "base": "star",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bookmark",
+  "category": "Interface",
+  "tags": [
+   "save",
+   "ribbon"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bookmark-plus",
+  "category": "Interface",
+  "tags": [
+   "save",
+   "ribbon"
+  ],
+  "base": "bookmark",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bookmark-minus",
+  "category": "Interface",
+  "tags": [
+   "save",
+   "ribbon"
+  ],
+  "base": "bookmark",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bookmark-check",
+  "category": "Interface",
+  "tags": [
+   "save",
+   "ribbon"
+  ],
+  "base": "bookmark",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bookmark-x",
+  "category": "Interface",
+  "tags": [
+   "save",
+   "ribbon"
+  ],
+  "base": "bookmark",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bookmark-alert",
+  "category": "Interface",
+  "tags": [
+   "save",
+   "ribbon"
+  ],
+  "base": "bookmark",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bookmark-off",
+  "category": "Interface",
+  "tags": [
+   "save",
+   "ribbon"
+  ],
+  "base": "bookmark",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "trash",
+  "category": "Interface",
+  "tags": [
+   "delete",
+   "bin",
+   "remove"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "pencil",
+  "category": "Interface",
+  "tags": [
+   "edit",
+   "write"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "pencil-off",
+  "category": "Interface",
+  "tags": [
+   "edit",
+   "write"
+  ],
+  "base": "pencil",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "filter",
+  "category": "Interface",
+  "tags": [
+   "funnel",
+   "sort"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "filter-off",
+  "category": "Interface",
+  "tags": [
+   "funnel",
+   "sort"
+  ],
+  "base": "filter",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "grid",
+  "category": "Interface",
+  "tags": [
+   "layout",
+   "tiles",
+   "apps"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "list",
+  "category": "Interface",
+  "tags": [
+   "bullets",
+   "items"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "link",
+  "category": "Interface",
+  "tags": [
+   "chain",
+   "url"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "link-off",
+  "category": "Interface",
+  "tags": [
+   "chain",
+   "url"
+  ],
+  "base": "link",
+  "kind": "off",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "external-link",
+  "category": "Interface",
+  "tags": [
+   "open",
+   "new window"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "log-out",
+  "category": "Interface",
+  "tags": [
+   "sign out",
+   "exit"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "log-in",
+  "category": "Interface",
+  "tags": [
+   "sign in",
+   "enter"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "toggle",
+  "category": "Interface",
+  "tags": [
+   "switch",
+   "on"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "info",
+  "category": "Interface",
+  "tags": [
+   "about",
+   "details"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "alert-triangle",
+  "category": "Interface",
+  "tags": [
+   "warning",
+   "caution"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "help-circle",
+  "category": "Interface",
+  "tags": [
+   "question",
+   "support"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "check-circle",
+  "category": "Interface",
+  "tags": [
+   "success",
+   "done"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "x-circle",
+  "category": "Interface",
+  "tags": [
+   "error",
+   "close"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "plus-circle",
+  "category": "Interface",
+  "tags": [
+   "add",
+   "new"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "loader",
+  "category": "Interface",
+  "tags": [
+   "loading",
+   "spinner",
+   "wait"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "smile",
+  "category": "Interface",
+  "tags": [
+   "emoji",
+   "happy",
+   "face"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "thumbs-up",
+  "category": "Interface",
+  "tags": [
+   "like",
+   "approve"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "thumbs-down",
+  "category": "Interface",
+  "tags": [
+   "dislike",
+   "reject"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "arrow-up",
+  "category": "Arrows",
+  "tags": [
+   "direction"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "arrow-right",
+  "category": "Arrows",
+  "tags": [
+   "direction",
+   "next"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "arrow-down",
+  "category": "Arrows",
+  "tags": [
+   "direction"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "arrow-left",
+  "category": "Arrows",
+  "tags": [
+   "direction",
+   "back"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "chevron-up",
+  "category": "Arrows",
+  "tags": [
+   "caret",
+   "expand"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "chevron-right",
+  "category": "Arrows",
+  "tags": [
+   "caret",
+   "next"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "chevron-down",
+  "category": "Arrows",
+  "tags": [
+   "caret",
+   "collapse"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "chevron-left",
+  "category": "Arrows",
+  "tags": [
+   "caret",
+   "back"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "arrow-up-right",
+  "category": "Arrows",
+  "tags": [
+   "diagonal",
+   "trend"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "arrow-down-left",
+  "category": "Arrows",
+  "tags": [
+   "diagonal"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "refresh",
+  "category": "Arrows",
+  "tags": [
+   "reload",
+   "sync",
+   "rotate"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "undo",
+  "category": "Arrows",
+  "tags": [
+   "back",
+   "revert"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "redo",
+  "category": "Arrows",
+  "tags": [
+   "forward",
+   "repeat"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "move",
+  "category": "Arrows",
+  "tags": [
+   "drag",
+   "pan"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "arrows-up-down",
+  "category": "Arrows",
+  "tags": [
+   "sort",
+   "swap"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "corner-down-right",
+  "category": "Arrows",
+  "tags": [
+   "reply",
+   "return"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "maximize",
+  "category": "Arrows",
+  "tags": [
+   "fullscreen",
+   "expand"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "minimize",
+  "category": "Arrows",
+  "tags": [
+   "exit fullscreen",
+   "shrink"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "download",
+  "category": "Arrows",
+  "tags": [
+   "save",
+   "get"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "upload",
+  "category": "Arrows",
+  "tags": [
+   "send",
+   "share"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "file",
+  "category": "Files",
+  "tags": [
+   "document",
+   "page"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-plus",
+  "category": "Files",
+  "tags": [
+   "document",
+   "page"
+  ],
+  "base": "file",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-minus",
+  "category": "Files",
+  "tags": [
+   "document",
+   "page"
+  ],
+  "base": "file",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-check",
+  "category": "Files",
+  "tags": [
+   "document",
+   "page"
+  ],
+  "base": "file",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-x",
+  "category": "Files",
+  "tags": [
+   "document",
+   "page"
+  ],
+  "base": "file",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-alert",
+  "category": "Files",
+  "tags": [
+   "document",
+   "page"
+  ],
+  "base": "file",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-text",
+  "category": "Files",
+  "tags": [
+   "document",
+   "notes"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-text-plus",
+  "category": "Files",
+  "tags": [
+   "document",
+   "notes"
+  ],
+  "base": "file-text",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-text-minus",
+  "category": "Files",
+  "tags": [
+   "document",
+   "notes"
+  ],
+  "base": "file-text",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-text-check",
+  "category": "Files",
+  "tags": [
+   "document",
+   "notes"
+  ],
+  "base": "file-text",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-text-x",
+  "category": "Files",
+  "tags": [
+   "document",
+   "notes"
+  ],
+  "base": "file-text",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-text-alert",
+  "category": "Files",
+  "tags": [
+   "document",
+   "notes"
+  ],
+  "base": "file-text",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-code",
+  "category": "Files",
+  "tags": [
+   "script",
+   "source"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-code-plus",
+  "category": "Files",
+  "tags": [
+   "script",
+   "source"
+  ],
+  "base": "file-code",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-code-minus",
+  "category": "Files",
+  "tags": [
+   "script",
+   "source"
+  ],
+  "base": "file-code",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-code-check",
+  "category": "Files",
+  "tags": [
+   "script",
+   "source"
+  ],
+  "base": "file-code",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-code-x",
+  "category": "Files",
+  "tags": [
+   "script",
+   "source"
+  ],
+  "base": "file-code",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "file-code-alert",
+  "category": "Files",
+  "tags": [
+   "script",
+   "source"
+  ],
+  "base": "file-code",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "folder",
+  "category": "Files",
+  "tags": [
+   "directory"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "folder-plus",
+  "category": "Files",
+  "tags": [
+   "directory"
+  ],
+  "base": "folder",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "folder-minus",
+  "category": "Files",
+  "tags": [
+   "directory"
+  ],
+  "base": "folder",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "folder-check",
+  "category": "Files",
+  "tags": [
+   "directory"
+  ],
+  "base": "folder",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "folder-x",
+  "category": "Files",
+  "tags": [
+   "directory"
+  ],
+  "base": "folder",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "folder-alert",
+  "category": "Files",
+  "tags": [
+   "directory"
+  ],
+  "base": "folder",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "folder-open",
+  "category": "Files",
+  "tags": [
+   "directory",
+   "browse"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "archive",
+  "category": "Files",
+  "tags": [
+   "box",
+   "storage"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "archive-plus",
+  "category": "Files",
+  "tags": [
+   "box",
+   "storage"
+  ],
+  "base": "archive",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "archive-minus",
+  "category": "Files",
+  "tags": [
+   "box",
+   "storage"
+  ],
+  "base": "archive",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "archive-check",
+  "category": "Files",
+  "tags": [
+   "box",
+   "storage"
+  ],
+  "base": "archive",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "archive-x",
+  "category": "Files",
+  "tags": [
+   "box",
+   "storage"
+  ],
+  "base": "archive",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "archive-alert",
+  "category": "Files",
+  "tags": [
+   "box",
+   "storage"
+  ],
+  "base": "archive",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "clipboard",
+  "category": "Files",
+  "tags": [
+   "paste",
+   "tasks"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "clipboard-plus",
+  "category": "Files",
+  "tags": [
+   "paste",
+   "tasks"
+  ],
+  "base": "clipboard",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "clipboard-minus",
+  "category": "Files",
+  "tags": [
+   "paste",
+   "tasks"
+  ],
+  "base": "clipboard",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "clipboard-check",
+  "category": "Files",
+  "tags": [
+   "paste",
+   "tasks"
+  ],
+  "base": "clipboard",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "clipboard-x",
+  "category": "Files",
+  "tags": [
+   "paste",
+   "tasks"
+  ],
+  "base": "clipboard",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "clipboard-alert",
+  "category": "Files",
+  "tags": [
+   "paste",
+   "tasks"
+  ],
+  "base": "clipboard",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "copy",
+  "category": "Files",
+  "tags": [
+   "duplicate",
+   "clone"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "save",
+  "category": "Files",
+  "tags": [
+   "floppy",
+   "disk"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "book",
+  "category": "Files",
+  "tags": [
+   "read",
+   "docs",
+   "manual"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "book-plus",
+  "category": "Files",
+  "tags": [
+   "read",
+   "docs",
+   "manual"
+  ],
+  "base": "book",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "book-minus",
+  "category": "Files",
+  "tags": [
+   "read",
+   "docs",
+   "manual"
+  ],
+  "base": "book",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "book-check",
+  "category": "Files",
+  "tags": [
+   "read",
+   "docs",
+   "manual"
+  ],
+  "base": "book",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "book-x",
+  "category": "Files",
+  "tags": [
+   "read",
+   "docs",
+   "manual"
+  ],
+  "base": "book",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "book-alert",
+  "category": "Files",
+  "tags": [
+   "read",
+   "docs",
+   "manual"
+  ],
+  "base": "book",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "monitor",
+  "category": "Devices",
+  "tags": [
+   "screen",
+   "desktop",
+   "display"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "monitor-plus",
+  "category": "Devices",
+  "tags": [
+   "screen",
+   "desktop",
+   "display"
+  ],
+  "base": "monitor",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "monitor-minus",
+  "category": "Devices",
+  "tags": [
+   "screen",
+   "desktop",
+   "display"
+  ],
+  "base": "monitor",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "monitor-check",
+  "category": "Devices",
+  "tags": [
+   "screen",
+   "desktop",
+   "display"
+  ],
+  "base": "monitor",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "monitor-x",
+  "category": "Devices",
+  "tags": [
+   "screen",
+   "desktop",
+   "display"
+  ],
+  "base": "monitor",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "monitor-alert",
+  "category": "Devices",
+  "tags": [
+   "screen",
+   "desktop",
+   "display"
+  ],
+  "base": "monitor",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "laptop",
+  "category": "Devices",
+  "tags": [
+   "computer",
+   "notebook"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "laptop-plus",
+  "category": "Devices",
+  "tags": [
+   "computer",
+   "notebook"
+  ],
+  "base": "laptop",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "laptop-minus",
+  "category": "Devices",
+  "tags": [
+   "computer",
+   "notebook"
+  ],
+  "base": "laptop",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "laptop-check",
+  "category": "Devices",
+  "tags": [
+   "computer",
+   "notebook"
+  ],
+  "base": "laptop",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "laptop-x",
+  "category": "Devices",
+  "tags": [
+   "computer",
+   "notebook"
+  ],
+  "base": "laptop",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "laptop-alert",
+  "category": "Devices",
+  "tags": [
+   "computer",
+   "notebook"
+  ],
+  "base": "laptop",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "smartphone",
+  "category": "Devices",
+  "tags": [
+   "phone",
+   "mobile"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "smartphone-plus",
+  "category": "Devices",
+  "tags": [
+   "phone",
+   "mobile"
+  ],
+  "base": "smartphone",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "smartphone-minus",
+  "category": "Devices",
+  "tags": [
+   "phone",
+   "mobile"
+  ],
+  "base": "smartphone",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "smartphone-check",
+  "category": "Devices",
+  "tags": [
+   "phone",
+   "mobile"
+  ],
+  "base": "smartphone",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "smartphone-x",
+  "category": "Devices",
+  "tags": [
+   "phone",
+   "mobile"
+  ],
+  "base": "smartphone",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "smartphone-alert",
+  "category": "Devices",
+  "tags": [
+   "phone",
+   "mobile"
+  ],
+  "base": "smartphone",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "tablet",
+  "category": "Devices",
+  "tags": [
+   "ipad",
+   "device"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "watch",
+  "category": "Devices",
+  "tags": [
+   "smartwatch",
+   "wearable"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "keyboard",
+  "category": "Devices",
+  "tags": [
+   "type",
+   "input"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "printer",
+  "category": "Devices",
+  "tags": [
+   "print",
+   "paper"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "cpu",
+  "category": "Devices",
+  "tags": [
+   "chip",
+   "processor"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "server",
+  "category": "Devices",
+  "tags": [
+   "hosting",
+   "rack"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "server-plus",
+  "category": "Devices",
+  "tags": [
+   "hosting",
+   "rack"
+  ],
+  "base": "server",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "server-minus",
+  "category": "Devices",
+  "tags": [
+   "hosting",
+   "rack"
+  ],
+  "base": "server",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "server-check",
+  "category": "Devices",
+  "tags": [
+   "hosting",
+   "rack"
+  ],
+  "base": "server",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "server-x",
+  "category": "Devices",
+  "tags": [
+   "hosting",
+   "rack"
+  ],
+  "base": "server",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "server-alert",
+  "category": "Devices",
+  "tags": [
+   "hosting",
+   "rack"
+  ],
+  "base": "server",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "wifi",
+  "category": "Devices",
+  "tags": [
+   "wireless",
+   "network",
+   "signal"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "wifi-off",
+  "category": "Devices",
+  "tags": [
+   "wireless",
+   "network",
+   "signal"
+  ],
+  "base": "wifi",
+  "kind": "off",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "battery",
+  "category": "Devices",
+  "tags": [
+   "power",
+   "charge"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "code",
+  "category": "AI & Dev",
+  "tags": [
+   "brackets",
+   "html",
+   "develop"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "terminal",
+  "category": "AI & Dev",
+  "tags": [
+   "console",
+   "shell",
+   "cli"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "terminal-plus",
+  "category": "AI & Dev",
+  "tags": [
+   "console",
+   "shell",
+   "cli"
+  ],
+  "base": "terminal",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "terminal-minus",
+  "category": "AI & Dev",
+  "tags": [
+   "console",
+   "shell",
+   "cli"
+  ],
+  "base": "terminal",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "terminal-check",
+  "category": "AI & Dev",
+  "tags": [
+   "console",
+   "shell",
+   "cli"
+  ],
+  "base": "terminal",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "terminal-x",
+  "category": "AI & Dev",
+  "tags": [
+   "console",
+   "shell",
+   "cli"
+  ],
+  "base": "terminal",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "terminal-alert",
+  "category": "AI & Dev",
+  "tags": [
+   "console",
+   "shell",
+   "cli"
+  ],
+  "base": "terminal",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "git-branch",
+  "category": "AI & Dev",
+  "tags": [
+   "version control",
+   "fork"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "git-commit",
+  "category": "AI & Dev",
+  "tags": [
+   "version control",
+   "node"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "database",
+  "category": "AI & Dev",
+  "tags": [
+   "storage",
+   "sql",
+   "data"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "database-plus",
+  "category": "AI & Dev",
+  "tags": [
+   "storage",
+   "sql",
+   "data"
+  ],
+  "base": "database",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "database-minus",
+  "category": "AI & Dev",
+  "tags": [
+   "storage",
+   "sql",
+   "data"
+  ],
+  "base": "database",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "database-check",
+  "category": "AI & Dev",
+  "tags": [
+   "storage",
+   "sql",
+   "data"
+  ],
+  "base": "database",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "database-x",
+  "category": "AI & Dev",
+  "tags": [
+   "storage",
+   "sql",
+   "data"
+  ],
+  "base": "database",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "database-alert",
+  "category": "AI & Dev",
+  "tags": [
+   "storage",
+   "sql",
+   "data"
+  ],
+  "base": "database",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bug",
+  "category": "AI & Dev",
+  "tags": [
+   "issue",
+   "debug",
+   "insect"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "sparkles",
+  "category": "AI & Dev",
+  "tags": [
+   "ai",
+   "magic",
+   "generate"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bot",
+  "category": "AI & Dev",
+  "tags": [
+   "ai",
+   "robot",
+   "agent",
+   "assistant"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bot-plus",
+  "category": "AI & Dev",
+  "tags": [
+   "ai",
+   "robot",
+   "agent",
+   "assistant"
+  ],
+  "base": "bot",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bot-minus",
+  "category": "AI & Dev",
+  "tags": [
+   "ai",
+   "robot",
+   "agent",
+   "assistant"
+  ],
+  "base": "bot",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bot-check",
+  "category": "AI & Dev",
+  "tags": [
+   "ai",
+   "robot",
+   "agent",
+   "assistant"
+  ],
+  "base": "bot",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bot-x",
+  "category": "AI & Dev",
+  "tags": [
+   "ai",
+   "robot",
+   "agent",
+   "assistant"
+  ],
+  "base": "bot",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bot-alert",
+  "category": "AI & Dev",
+  "tags": [
+   "ai",
+   "robot",
+   "agent",
+   "assistant"
+  ],
+  "base": "bot",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "brain",
+  "category": "AI & Dev",
+  "tags": [
+   "ai",
+   "think",
+   "mind"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "workflow",
+  "category": "AI & Dev",
+  "tags": [
+   "pipeline",
+   "automation",
+   "flow"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "plug",
+  "category": "AI & Dev",
+  "tags": [
+   "connector",
+   "integration",
+   "mcp"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "plug-off",
+  "category": "AI & Dev",
+  "tags": [
+   "connector",
+   "integration",
+   "mcp"
+  ],
+  "base": "plug",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "cloud",
+  "category": "AI & Dev",
+  "tags": [
+   "hosting",
+   "storage",
+   "weather"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "cloud-plus",
+  "category": "AI & Dev",
+  "tags": [
+   "hosting",
+   "storage",
+   "weather"
+  ],
+  "base": "cloud",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "cloud-minus",
+  "category": "AI & Dev",
+  "tags": [
+   "hosting",
+   "storage",
+   "weather"
+  ],
+  "base": "cloud",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "cloud-check",
+  "category": "AI & Dev",
+  "tags": [
+   "hosting",
+   "storage",
+   "weather"
+  ],
+  "base": "cloud",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "cloud-x",
+  "category": "AI & Dev",
+  "tags": [
+   "hosting",
+   "storage",
+   "weather"
+  ],
+  "base": "cloud",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "cloud-alert",
+  "category": "AI & Dev",
+  "tags": [
+   "hosting",
+   "storage",
+   "weather"
+  ],
+  "base": "cloud",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "cloud-off",
+  "category": "AI & Dev",
+  "tags": [
+   "hosting",
+   "storage",
+   "weather"
+  ],
+  "base": "cloud",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "command",
+  "category": "AI & Dev",
+  "tags": [
+   "cmd",
+   "shortcut",
+   "mac"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "hash",
+  "category": "AI & Dev",
+  "tags": [
+   "number",
+   "channel",
+   "tag"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "braces",
+  "category": "AI & Dev",
+  "tags": [
+   "json",
+   "object",
+   "code"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "layers",
+  "category": "AI & Dev",
+  "tags": [
+   "stack",
+   "context",
+   "levels"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "layers-plus",
+  "category": "AI & Dev",
+  "tags": [
+   "stack",
+   "context",
+   "levels"
+  ],
+  "base": "layers",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "layers-minus",
+  "category": "AI & Dev",
+  "tags": [
+   "stack",
+   "context",
+   "levels"
+  ],
+  "base": "layers",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "layers-check",
+  "category": "AI & Dev",
+  "tags": [
+   "stack",
+   "context",
+   "levels"
+  ],
+  "base": "layers",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "layers-x",
+  "category": "AI & Dev",
+  "tags": [
+   "stack",
+   "context",
+   "levels"
+  ],
+  "base": "layers",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "layers-alert",
+  "category": "AI & Dev",
+  "tags": [
+   "stack",
+   "context",
+   "levels"
+  ],
+  "base": "layers",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "network",
+  "category": "AI & Dev",
+  "tags": [
+   "agents",
+   "subagent",
+   "nodes",
+   "graph"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "mail",
+  "category": "Communication",
+  "tags": [
+   "email",
+   "envelope",
+   "message"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "mail-plus",
+  "category": "Communication",
+  "tags": [
+   "email",
+   "envelope",
+   "message"
+  ],
+  "base": "mail",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "mail-minus",
+  "category": "Communication",
+  "tags": [
+   "email",
+   "envelope",
+   "message"
+  ],
+  "base": "mail",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "mail-check",
+  "category": "Communication",
+  "tags": [
+   "email",
+   "envelope",
+   "message"
+  ],
+  "base": "mail",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "mail-x",
+  "category": "Communication",
+  "tags": [
+   "email",
+   "envelope",
+   "message"
+  ],
+  "base": "mail",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "mail-alert",
+  "category": "Communication",
+  "tags": [
+   "email",
+   "envelope",
+   "message"
+  ],
+  "base": "mail",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "message-square",
+  "category": "Communication",
+  "tags": [
+   "chat",
+   "comment"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "message-square-plus",
+  "category": "Communication",
+  "tags": [
+   "chat",
+   "comment"
+  ],
+  "base": "message-square",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "message-square-minus",
+  "category": "Communication",
+  "tags": [
+   "chat",
+   "comment"
+  ],
+  "base": "message-square",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "message-square-check",
+  "category": "Communication",
+  "tags": [
+   "chat",
+   "comment"
+  ],
+  "base": "message-square",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "message-square-x",
+  "category": "Communication",
+  "tags": [
+   "chat",
+   "comment"
+  ],
+  "base": "message-square",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "message-square-alert",
+  "category": "Communication",
+  "tags": [
+   "chat",
+   "comment"
+  ],
+  "base": "message-square",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "message-square-off",
+  "category": "Communication",
+  "tags": [
+   "chat",
+   "comment"
+  ],
+  "base": "message-square",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "message-circle",
+  "category": "Communication",
+  "tags": [
+   "chat",
+   "bubble"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "message-circle-plus",
+  "category": "Communication",
+  "tags": [
+   "chat",
+   "bubble"
+  ],
+  "base": "message-circle",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "message-circle-minus",
+  "category": "Communication",
+  "tags": [
+   "chat",
+   "bubble"
+  ],
+  "base": "message-circle",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "message-circle-check",
+  "category": "Communication",
+  "tags": [
+   "chat",
+   "bubble"
+  ],
+  "base": "message-circle",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "message-circle-x",
+  "category": "Communication",
+  "tags": [
+   "chat",
+   "bubble"
+  ],
+  "base": "message-circle",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "message-circle-alert",
+  "category": "Communication",
+  "tags": [
+   "chat",
+   "bubble"
+  ],
+  "base": "message-circle",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "phone",
+  "category": "Communication",
+  "tags": [
+   "call",
+   "telephone"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "phone-off",
+  "category": "Communication",
+  "tags": [
+   "call",
+   "telephone"
+  ],
+  "base": "phone",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "send",
+  "category": "Communication",
+  "tags": [
+   "paper plane",
+   "submit"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "at-sign",
+  "category": "Communication",
+  "tags": [
+   "email",
+   "mention"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "inbox",
+  "category": "Communication",
+  "tags": [
+   "tray",
+   "mail"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "inbox-plus",
+  "category": "Communication",
+  "tags": [
+   "tray",
+   "mail"
+  ],
+  "base": "inbox",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "inbox-minus",
+  "category": "Communication",
+  "tags": [
+   "tray",
+   "mail"
+  ],
+  "base": "inbox",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "inbox-check",
+  "category": "Communication",
+  "tags": [
+   "tray",
+   "mail"
+  ],
+  "base": "inbox",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "inbox-x",
+  "category": "Communication",
+  "tags": [
+   "tray",
+   "mail"
+  ],
+  "base": "inbox",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "inbox-alert",
+  "category": "Communication",
+  "tags": [
+   "tray",
+   "mail"
+  ],
+  "base": "inbox",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "megaphone",
+  "category": "Communication",
+  "tags": [
+   "announce",
+   "marketing"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "play",
+  "category": "Media",
+  "tags": [
+   "start",
+   "video"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "pause",
+  "category": "Media",
+  "tags": [
+   "hold"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "stop",
+  "category": "Media",
+  "tags": [
+   "end"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "skip-forward",
+  "category": "Media",
+  "tags": [
+   "next",
+   "track"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "skip-back",
+  "category": "Media",
+  "tags": [
+   "previous",
+   "track"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "volume",
+  "category": "Media",
+  "tags": [
+   "sound",
+   "speaker",
+   "audio"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "volume-off",
+  "category": "Media",
+  "tags": [
+   "sound",
+   "speaker",
+   "audio"
+  ],
+  "base": "volume",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "image",
+  "category": "Media",
+  "tags": [
+   "photo",
+   "picture"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "image-plus",
+  "category": "Media",
+  "tags": [
+   "photo",
+   "picture"
+  ],
+  "base": "image",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "image-minus",
+  "category": "Media",
+  "tags": [
+   "photo",
+   "picture"
+  ],
+  "base": "image",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "image-check",
+  "category": "Media",
+  "tags": [
+   "photo",
+   "picture"
+  ],
+  "base": "image",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "image-x",
+  "category": "Media",
+  "tags": [
+   "photo",
+   "picture"
+  ],
+  "base": "image",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "image-alert",
+  "category": "Media",
+  "tags": [
+   "photo",
+   "picture"
+  ],
+  "base": "image",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "image-off",
+  "category": "Media",
+  "tags": [
+   "photo",
+   "picture"
+  ],
+  "base": "image",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "camera",
+  "category": "Media",
+  "tags": [
+   "photo",
+   "capture"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "camera-plus",
+  "category": "Media",
+  "tags": [
+   "photo",
+   "capture"
+  ],
+  "base": "camera",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "camera-minus",
+  "category": "Media",
+  "tags": [
+   "photo",
+   "capture"
+  ],
+  "base": "camera",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "camera-check",
+  "category": "Media",
+  "tags": [
+   "photo",
+   "capture"
+  ],
+  "base": "camera",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "camera-x",
+  "category": "Media",
+  "tags": [
+   "photo",
+   "capture"
+  ],
+  "base": "camera",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "camera-alert",
+  "category": "Media",
+  "tags": [
+   "photo",
+   "capture"
+  ],
+  "base": "camera",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "camera-off",
+  "category": "Media",
+  "tags": [
+   "photo",
+   "capture"
+  ],
+  "base": "camera",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "music",
+  "category": "Media",
+  "tags": [
+   "note",
+   "song",
+   "audio"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "mic",
+  "category": "Media",
+  "tags": [
+   "microphone",
+   "record",
+   "voice"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "mic-off",
+  "category": "Media",
+  "tags": [
+   "microphone",
+   "record",
+   "voice"
+  ],
+  "base": "mic",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "video",
+  "category": "Media",
+  "tags": [
+   "camera",
+   "film",
+   "record"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "video-plus",
+  "category": "Media",
+  "tags": [
+   "camera",
+   "film",
+   "record"
+  ],
+  "base": "video",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "video-minus",
+  "category": "Media",
+  "tags": [
+   "camera",
+   "film",
+   "record"
+  ],
+  "base": "video",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "video-check",
+  "category": "Media",
+  "tags": [
+   "camera",
+   "film",
+   "record"
+  ],
+  "base": "video",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "video-x",
+  "category": "Media",
+  "tags": [
+   "camera",
+   "film",
+   "record"
+  ],
+  "base": "video",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "video-alert",
+  "category": "Media",
+  "tags": [
+   "camera",
+   "film",
+   "record"
+  ],
+  "base": "video",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "video-off",
+  "category": "Media",
+  "tags": [
+   "camera",
+   "film",
+   "record"
+  ],
+  "base": "video",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shopping-cart",
+  "category": "Commerce",
+  "tags": [
+   "basket",
+   "buy",
+   "checkout"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shopping-cart-plus",
+  "category": "Commerce",
+  "tags": [
+   "basket",
+   "buy",
+   "checkout"
+  ],
+  "base": "shopping-cart",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shopping-cart-minus",
+  "category": "Commerce",
+  "tags": [
+   "basket",
+   "buy",
+   "checkout"
+  ],
+  "base": "shopping-cart",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shopping-cart-check",
+  "category": "Commerce",
+  "tags": [
+   "basket",
+   "buy",
+   "checkout"
+  ],
+  "base": "shopping-cart",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shopping-cart-x",
+  "category": "Commerce",
+  "tags": [
+   "basket",
+   "buy",
+   "checkout"
+  ],
+  "base": "shopping-cart",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shopping-cart-alert",
+  "category": "Commerce",
+  "tags": [
+   "basket",
+   "buy",
+   "checkout"
+  ],
+  "base": "shopping-cart",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shopping-bag",
+  "category": "Commerce",
+  "tags": [
+   "buy",
+   "store"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shopping-bag-plus",
+  "category": "Commerce",
+  "tags": [
+   "buy",
+   "store"
+  ],
+  "base": "shopping-bag",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shopping-bag-minus",
+  "category": "Commerce",
+  "tags": [
+   "buy",
+   "store"
+  ],
+  "base": "shopping-bag",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shopping-bag-check",
+  "category": "Commerce",
+  "tags": [
+   "buy",
+   "store"
+  ],
+  "base": "shopping-bag",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shopping-bag-x",
+  "category": "Commerce",
+  "tags": [
+   "buy",
+   "store"
+  ],
+  "base": "shopping-bag",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shopping-bag-alert",
+  "category": "Commerce",
+  "tags": [
+   "buy",
+   "store"
+  ],
+  "base": "shopping-bag",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "credit-card",
+  "category": "Commerce",
+  "tags": [
+   "payment",
+   "bank"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "credit-card-plus",
+  "category": "Commerce",
+  "tags": [
+   "payment",
+   "bank"
+  ],
+  "base": "credit-card",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "credit-card-minus",
+  "category": "Commerce",
+  "tags": [
+   "payment",
+   "bank"
+  ],
+  "base": "credit-card",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "credit-card-check",
+  "category": "Commerce",
+  "tags": [
+   "payment",
+   "bank"
+  ],
+  "base": "credit-card",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "credit-card-x",
+  "category": "Commerce",
+  "tags": [
+   "payment",
+   "bank"
+  ],
+  "base": "credit-card",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "credit-card-alert",
+  "category": "Commerce",
+  "tags": [
+   "payment",
+   "bank"
+  ],
+  "base": "credit-card",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "tag",
+  "category": "Commerce",
+  "tags": [
+   "price",
+   "label"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "tag-plus",
+  "category": "Commerce",
+  "tags": [
+   "price",
+   "label"
+  ],
+  "base": "tag",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "tag-minus",
+  "category": "Commerce",
+  "tags": [
+   "price",
+   "label"
+  ],
+  "base": "tag",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "tag-check",
+  "category": "Commerce",
+  "tags": [
+   "price",
+   "label"
+  ],
+  "base": "tag",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "tag-x",
+  "category": "Commerce",
+  "tags": [
+   "price",
+   "label"
+  ],
+  "base": "tag",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "tag-alert",
+  "category": "Commerce",
+  "tags": [
+   "price",
+   "label"
+  ],
+  "base": "tag",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "gift",
+  "category": "Commerce",
+  "tags": [
+   "present",
+   "reward"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "wallet",
+  "category": "Commerce",
+  "tags": [
+   "money",
+   "payment"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "wallet-plus",
+  "category": "Commerce",
+  "tags": [
+   "money",
+   "payment"
+  ],
+  "base": "wallet",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "wallet-minus",
+  "category": "Commerce",
+  "tags": [
+   "money",
+   "payment"
+  ],
+  "base": "wallet",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "wallet-check",
+  "category": "Commerce",
+  "tags": [
+   "money",
+   "payment"
+  ],
+  "base": "wallet",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "wallet-x",
+  "category": "Commerce",
+  "tags": [
+   "money",
+   "payment"
+  ],
+  "base": "wallet",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "wallet-alert",
+  "category": "Commerce",
+  "tags": [
+   "money",
+   "payment"
+  ],
+  "base": "wallet",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "receipt",
+  "category": "Commerce",
+  "tags": [
+   "invoice",
+   "bill"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "receipt-plus",
+  "category": "Commerce",
+  "tags": [
+   "invoice",
+   "bill"
+  ],
+  "base": "receipt",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "receipt-minus",
+  "category": "Commerce",
+  "tags": [
+   "invoice",
+   "bill"
+  ],
+  "base": "receipt",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "receipt-check",
+  "category": "Commerce",
+  "tags": [
+   "invoice",
+   "bill"
+  ],
+  "base": "receipt",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "receipt-x",
+  "category": "Commerce",
+  "tags": [
+   "invoice",
+   "bill"
+  ],
+  "base": "receipt",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "receipt-alert",
+  "category": "Commerce",
+  "tags": [
+   "invoice",
+   "bill"
+  ],
+  "base": "receipt",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "lock",
+  "category": "Security",
+  "tags": [
+   "secure",
+   "private",
+   "password"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "unlock",
+  "category": "Security",
+  "tags": [
+   "open",
+   "public"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "key",
+  "category": "Security",
+  "tags": [
+   "password",
+   "access"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "key-plus",
+  "category": "Security",
+  "tags": [
+   "password",
+   "access"
+  ],
+  "base": "key",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "key-minus",
+  "category": "Security",
+  "tags": [
+   "password",
+   "access"
+  ],
+  "base": "key",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "key-check",
+  "category": "Security",
+  "tags": [
+   "password",
+   "access"
+  ],
+  "base": "key",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "key-x",
+  "category": "Security",
+  "tags": [
+   "password",
+   "access"
+  ],
+  "base": "key",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "key-alert",
+  "category": "Security",
+  "tags": [
+   "password",
+   "access"
+  ],
+  "base": "key",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shield",
+  "category": "Security",
+  "tags": [
+   "protect",
+   "safe"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shield-plus",
+  "category": "Security",
+  "tags": [
+   "protect",
+   "safe"
+  ],
+  "base": "shield",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shield-minus",
+  "category": "Security",
+  "tags": [
+   "protect",
+   "safe"
+  ],
+  "base": "shield",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shield-x",
+  "category": "Security",
+  "tags": [
+   "protect",
+   "safe"
+  ],
+  "base": "shield",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shield-alert",
+  "category": "Security",
+  "tags": [
+   "protect",
+   "safe"
+  ],
+  "base": "shield",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shield-off",
+  "category": "Security",
+  "tags": [
+   "protect",
+   "safe"
+  ],
+  "base": "shield",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shield-check",
+  "category": "Security",
+  "tags": [
+   "verified",
+   "secure"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "scan",
+  "category": "Security",
+  "tags": [
+   "qr",
+   "frame",
+   "capture"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "clock",
+  "category": "Time",
+  "tags": [
+   "time",
+   "hour"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "clock-plus",
+  "category": "Time",
+  "tags": [
+   "time",
+   "hour"
+  ],
+  "base": "clock",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "clock-minus",
+  "category": "Time",
+  "tags": [
+   "time",
+   "hour"
+  ],
+  "base": "clock",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "clock-check",
+  "category": "Time",
+  "tags": [
+   "time",
+   "hour"
+  ],
+  "base": "clock",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "clock-x",
+  "category": "Time",
+  "tags": [
+   "time",
+   "hour"
+  ],
+  "base": "clock",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "clock-alert",
+  "category": "Time",
+  "tags": [
+   "time",
+   "hour"
+  ],
+  "base": "clock",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "calendar",
+  "category": "Time",
+  "tags": [
+   "date",
+   "schedule",
+   "event"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "calendar-plus",
+  "category": "Time",
+  "tags": [
+   "date",
+   "schedule",
+   "event"
+  ],
+  "base": "calendar",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "calendar-minus",
+  "category": "Time",
+  "tags": [
+   "date",
+   "schedule",
+   "event"
+  ],
+  "base": "calendar",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "calendar-check",
+  "category": "Time",
+  "tags": [
+   "date",
+   "schedule",
+   "event"
+  ],
+  "base": "calendar",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "calendar-x",
+  "category": "Time",
+  "tags": [
+   "date",
+   "schedule",
+   "event"
+  ],
+  "base": "calendar",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "calendar-alert",
+  "category": "Time",
+  "tags": [
+   "date",
+   "schedule",
+   "event"
+  ],
+  "base": "calendar",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "calendar-off",
+  "category": "Time",
+  "tags": [
+   "date",
+   "schedule",
+   "event"
+  ],
+  "base": "calendar",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "hourglass",
+  "category": "Time",
+  "tags": [
+   "wait",
+   "timer"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "timer",
+  "category": "Time",
+  "tags": [
+   "stopwatch",
+   "countdown"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "sun",
+  "category": "Weather & Nature",
+  "tags": [
+   "day",
+   "light",
+   "brightness"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "moon",
+  "category": "Weather & Nature",
+  "tags": [
+   "night",
+   "dark"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "cloud-rain",
+  "category": "Weather & Nature",
+  "tags": [
+   "weather",
+   "rain"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "snowflake",
+  "category": "Weather & Nature",
+  "tags": [
+   "winter",
+   "cold",
+   "freeze"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "zap",
+  "category": "Weather & Nature",
+  "tags": [
+   "lightning",
+   "bolt",
+   "power",
+   "fast"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "zap-off",
+  "category": "Weather & Nature",
+  "tags": [
+   "lightning",
+   "bolt",
+   "power",
+   "fast"
+  ],
+  "base": "zap",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "droplet",
+  "category": "Weather & Nature",
+  "tags": [
+   "water",
+   "liquid"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "leaf",
+  "category": "Weather & Nature",
+  "tags": [
+   "plant",
+   "eco",
+   "nature"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "flame",
+  "category": "Weather & Nature",
+  "tags": [
+   "fire",
+   "hot",
+   "trending"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "mountain",
+  "category": "Weather & Nature",
+  "tags": [
+   "peak",
+   "landscape"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "globe",
+  "category": "Places",
+  "tags": [
+   "world",
+   "web",
+   "language"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "globe-plus",
+  "category": "Places",
+  "tags": [
+   "world",
+   "web",
+   "language"
+  ],
+  "base": "globe",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "globe-minus",
+  "category": "Places",
+  "tags": [
+   "world",
+   "web",
+   "language"
+  ],
+  "base": "globe",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "globe-check",
+  "category": "Places",
+  "tags": [
+   "world",
+   "web",
+   "language"
+  ],
+  "base": "globe",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "globe-x",
+  "category": "Places",
+  "tags": [
+   "world",
+   "web",
+   "language"
+  ],
+  "base": "globe",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "globe-alert",
+  "category": "Places",
+  "tags": [
+   "world",
+   "web",
+   "language"
+  ],
+  "base": "globe",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "map-pin",
+  "category": "Places",
+  "tags": [
+   "location",
+   "marker",
+   "place"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "map-pin-plus",
+  "category": "Places",
+  "tags": [
+   "location",
+   "marker",
+   "place"
+  ],
+  "base": "map-pin",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "map-pin-minus",
+  "category": "Places",
+  "tags": [
+   "location",
+   "marker",
+   "place"
+  ],
+  "base": "map-pin",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "map-pin-check",
+  "category": "Places",
+  "tags": [
+   "location",
+   "marker",
+   "place"
+  ],
+  "base": "map-pin",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "map-pin-x",
+  "category": "Places",
+  "tags": [
+   "location",
+   "marker",
+   "place"
+  ],
+  "base": "map-pin",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "map-pin-alert",
+  "category": "Places",
+  "tags": [
+   "location",
+   "marker",
+   "place"
+  ],
+  "base": "map-pin",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "map-pin-off",
+  "category": "Places",
+  "tags": [
+   "location",
+   "marker",
+   "place"
+  ],
+  "base": "map-pin",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "map",
+  "category": "Places",
+  "tags": [
+   "route",
+   "travel"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "map-plus",
+  "category": "Places",
+  "tags": [
+   "route",
+   "travel"
+  ],
+  "base": "map",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "map-minus",
+  "category": "Places",
+  "tags": [
+   "route",
+   "travel"
+  ],
+  "base": "map",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "map-check",
+  "category": "Places",
+  "tags": [
+   "route",
+   "travel"
+  ],
+  "base": "map",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "map-x",
+  "category": "Places",
+  "tags": [
+   "route",
+   "travel"
+  ],
+  "base": "map",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "map-alert",
+  "category": "Places",
+  "tags": [
+   "route",
+   "travel"
+  ],
+  "base": "map",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "compass",
+  "category": "Places",
+  "tags": [
+   "direction",
+   "navigate",
+   "explore"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "flag",
+  "category": "Places",
+  "tags": [
+   "report",
+   "milestone"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "circle",
+  "category": "Shapes & Objects",
+  "tags": [
+   "round",
+   "shape"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "square",
+  "category": "Shapes & Objects",
+  "tags": [
+   "box",
+   "shape"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "triangle",
+  "category": "Shapes & Objects",
+  "tags": [
+   "shape",
+   "delta"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "hexagon",
+  "category": "Shapes & Objects",
+  "tags": [
+   "shape",
+   "polygon"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "box",
+  "category": "Shapes & Objects",
+  "tags": [
+   "package",
+   "cube",
+   "shipping"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "box-plus",
+  "category": "Shapes & Objects",
+  "tags": [
+   "package",
+   "cube",
+   "shipping"
+  ],
+  "base": "box",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "box-minus",
+  "category": "Shapes & Objects",
+  "tags": [
+   "package",
+   "cube",
+   "shipping"
+  ],
+  "base": "box",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "box-check",
+  "category": "Shapes & Objects",
+  "tags": [
+   "package",
+   "cube",
+   "shipping"
+  ],
+  "base": "box",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "box-x",
+  "category": "Shapes & Objects",
+  "tags": [
+   "package",
+   "cube",
+   "shipping"
+  ],
+  "base": "box",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "box-alert",
+  "category": "Shapes & Objects",
+  "tags": [
+   "package",
+   "cube",
+   "shipping"
+  ],
+  "base": "box",
+  "kind": "badge",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "lightbulb",
+  "category": "Shapes & Objects",
+  "tags": [
+   "idea",
+   "tip"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "lightbulb-off",
+  "category": "Shapes & Objects",
+  "tags": [
+   "idea",
+   "tip"
+  ],
+  "base": "lightbulb",
+  "kind": "off",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "award",
+  "category": "Shapes & Objects",
+  "tags": [
+   "badge",
+   "medal",
+   "achievement"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "palette",
+  "category": "Shapes & Objects",
+  "tags": [
+   "colour",
+   "design",
+   "paint"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "trending-up",
+  "category": "Charts",
+  "tags": [
+   "growth",
+   "increase",
+   "stocks"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "trending-down",
+  "category": "Charts",
+  "tags": [
+   "decrease",
+   "loss"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "bar-chart",
+  "category": "Charts",
+  "tags": [
+   "stats",
+   "analytics",
+   "graph"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "pie-chart",
+  "category": "Charts",
+  "tags": [
+   "stats",
+   "share",
+   "graph"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "activity",
+  "category": "Charts",
+  "tags": [
+   "pulse",
+   "heartbeat",
+   "monitoring"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "dirham",
+  "category": "Currency",
+  "tags": [
+   "AED",
+   "UAE dirham",
+   "United Arab Emirates",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-dirham",
+  "category": "Currency",
+  "tags": [
+   "AED",
+   "UAE dirham",
+   "United Arab Emirates",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-dirham",
+  "category": "Currency",
+  "tags": [
+   "AED",
+   "UAE dirham",
+   "United Arab Emirates",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-af",
+  "category": "Currency",
+  "tags": [
+   "AFN",
+   "Afghan afghani",
+   "Afghanistan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-af",
+  "category": "Currency",
+  "tags": [
+   "AFN",
+   "Afghan afghani",
+   "Afghanistan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-af",
+  "category": "Currency",
+  "tags": [
+   "AFN",
+   "Afghan afghani",
+   "Afghanistan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-l",
+  "category": "Currency",
+  "tags": [
+   "ALL",
+   "Albanian lek",
+   "Albania",
+   "HNL",
+   "Honduran lempira",
+   "Honduras",
+   "LSL",
+   "Lesotho loti",
+   "Lesotho",
+   "MDL",
+   "Moldovan leu",
+   "Moldova",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-l",
+  "category": "Currency",
+  "tags": [
+   "ALL",
+   "Albanian lek",
+   "Albania",
+   "HNL",
+   "Honduran lempira",
+   "Honduras",
+   "LSL",
+   "Lesotho loti",
+   "Lesotho",
+   "MDL",
+   "Moldovan leu",
+   "Moldova",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-l",
+  "category": "Currency",
+  "tags": [
+   "ALL",
+   "Albanian lek",
+   "Albania",
+   "HNL",
+   "Honduran lempira",
+   "Honduras",
+   "LSL",
+   "Lesotho loti",
+   "Lesotho",
+   "MDL",
+   "Moldovan leu",
+   "Moldova",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-amd",
+  "category": "Currency",
+  "tags": [
+   "AMD",
+   "Armenian dram",
+   "Armenia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "currency-kz",
+  "category": "Currency",
+  "tags": [
+   "AOA",
+   "Angolan kwanza",
+   "Angola",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-kz",
+  "category": "Currency",
+  "tags": [
+   "AOA",
+   "Angolan kwanza",
+   "Angola",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-kz",
+  "category": "Currency",
+  "tags": [
+   "AOA",
+   "Angolan kwanza",
+   "Angola",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "dollar",
+  "category": "Currency",
+  "tags": [
+   "ARS",
+   "Argentine peso",
+   "Argentina",
+   "AUD",
+   "Australian dollar",
+   "Australia",
+   "Kiribati",
+   "Nauru",
+   "Tuvalu",
+   "BBD",
+   "Barbadian dollar",
+   "Barbados",
+   "BMD",
+   "Bermudian dollar",
+   "Bermuda",
+   "BND",
+   "Brunei dollar",
+   "Brunei",
+   "BSD",
+   "Bahamian dollar",
+   "Bahamas",
+   "BZD",
+   "Belize dollar",
+   "Belize",
+   "CAD",
+   "Canadian dollar",
+   "Canada",
+   "CLP",
+   "Chilean peso",
+   "Chile",
+   "COP",
+   "Colombian peso",
+   "Colombia",
+   "CUP",
+   "Cuban peso",
+   "Cuba",
+   "DOP",
+   "Dominican peso",
+   "Dominican Republic",
+   "FJD",
+   "Fijian dollar",
+   "Fiji",
+   "GYD",
+   "Guyanese dollar",
+   "Guyana",
+   "HKD",
+   "Hong Kong dollar",
+   "Hong Kong",
+   "JMD",
+   "Jamaican dollar",
+   "Jamaica",
+   "KYD",
+   "Cayman Islands dollar",
+   "Cayman Islands",
+   "LRD",
+   "Liberian dollar",
+   "Liberia",
+   "MOP",
+   "Macanese pataca",
+   "Macau",
+   "MXN",
+   "Mexican peso",
+   "Mexico",
+   "NAD",
+   "Namibian dollar",
+   "Namibia",
+   "NZD",
+   "New Zealand dollar",
+   "New Zealand",
+   "Cook Islands",
+   "Niue",
+   "Pitcairn Islands",
+   "Tokelau",
+   "SBD",
+   "Solomon Islands dollar",
+   "Solomon Islands",
+   "SGD",
+   "Singapore dollar",
+   "Singapore",
+   "SRD",
+   "Surinamese dollar",
+   "Suriname",
+   "TTD",
+   "Trinidad and Tobago dollar",
+   "Trinidad and Tobago",
+   "TWD",
+   "New Taiwan dollar",
+   "Taiwan",
+   "USD",
+   "United States dollar",
+   "United States",
+   "Ecuador",
+   "El Salvador",
+   "Panama",
+   "Timor-Leste",
+   "Zimbabwe",
+   "Puerto Rico",
+   "Marshall Islands",
+   "Micronesia",
+   "Palau",
+   "British Virgin Islands",
+   "Turks and Caicos Islands",
+   "Caribbean Netherlands",
+   "UYU",
+   "Uruguayan peso",
+   "Uruguay",
+   "XCD",
+   "East Caribbean dollar",
+   "Antigua and Barbuda",
+   "Dominica",
+   "Grenada",
+   "Saint Kitts and Nevis",
+   "Saint Lucia",
+   "Saint Vincent and the Grenadines",
+   "Anguilla",
+   "Montserrat",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-dollar",
+  "category": "Currency",
+  "tags": [
+   "ARS",
+   "Argentine peso",
+   "Argentina",
+   "AUD",
+   "Australian dollar",
+   "Australia",
+   "Kiribati",
+   "Nauru",
+   "Tuvalu",
+   "BBD",
+   "Barbadian dollar",
+   "Barbados",
+   "BMD",
+   "Bermudian dollar",
+   "Bermuda",
+   "BND",
+   "Brunei dollar",
+   "Brunei",
+   "BSD",
+   "Bahamian dollar",
+   "Bahamas",
+   "BZD",
+   "Belize dollar",
+   "Belize",
+   "CAD",
+   "Canadian dollar",
+   "Canada",
+   "CLP",
+   "Chilean peso",
+   "Chile",
+   "COP",
+   "Colombian peso",
+   "Colombia",
+   "CUP",
+   "Cuban peso",
+   "Cuba",
+   "DOP",
+   "Dominican peso",
+   "Dominican Republic",
+   "FJD",
+   "Fijian dollar",
+   "Fiji",
+   "GYD",
+   "Guyanese dollar",
+   "Guyana",
+   "HKD",
+   "Hong Kong dollar",
+   "Hong Kong",
+   "JMD",
+   "Jamaican dollar",
+   "Jamaica",
+   "KYD",
+   "Cayman Islands dollar",
+   "Cayman Islands",
+   "LRD",
+   "Liberian dollar",
+   "Liberia",
+   "MOP",
+   "Macanese pataca",
+   "Macau",
+   "MXN",
+   "Mexican peso",
+   "Mexico",
+   "NAD",
+   "Namibian dollar",
+   "Namibia",
+   "NZD",
+   "New Zealand dollar",
+   "New Zealand",
+   "Cook Islands",
+   "Niue",
+   "Pitcairn Islands",
+   "Tokelau",
+   "SBD",
+   "Solomon Islands dollar",
+   "Solomon Islands",
+   "SGD",
+   "Singapore dollar",
+   "Singapore",
+   "SRD",
+   "Surinamese dollar",
+   "Suriname",
+   "TTD",
+   "Trinidad and Tobago dollar",
+   "Trinidad and Tobago",
+   "TWD",
+   "New Taiwan dollar",
+   "Taiwan",
+   "USD",
+   "United States dollar",
+   "United States",
+   "Ecuador",
+   "El Salvador",
+   "Panama",
+   "Timor-Leste",
+   "Zimbabwe",
+   "Puerto Rico",
+   "Marshall Islands",
+   "Micronesia",
+   "Palau",
+   "British Virgin Islands",
+   "Turks and Caicos Islands",
+   "Caribbean Netherlands",
+   "UYU",
+   "Uruguayan peso",
+   "Uruguay",
+   "XCD",
+   "East Caribbean dollar",
+   "Antigua and Barbuda",
+   "Dominica",
+   "Grenada",
+   "Saint Kitts and Nevis",
+   "Saint Lucia",
+   "Saint Vincent and the Grenadines",
+   "Anguilla",
+   "Montserrat",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-dollar",
+  "category": "Currency",
+  "tags": [
+   "ARS",
+   "Argentine peso",
+   "Argentina",
+   "AUD",
+   "Australian dollar",
+   "Australia",
+   "Kiribati",
+   "Nauru",
+   "Tuvalu",
+   "BBD",
+   "Barbadian dollar",
+   "Barbados",
+   "BMD",
+   "Bermudian dollar",
+   "Bermuda",
+   "BND",
+   "Brunei dollar",
+   "Brunei",
+   "BSD",
+   "Bahamian dollar",
+   "Bahamas",
+   "BZD",
+   "Belize dollar",
+   "Belize",
+   "CAD",
+   "Canadian dollar",
+   "Canada",
+   "CLP",
+   "Chilean peso",
+   "Chile",
+   "COP",
+   "Colombian peso",
+   "Colombia",
+   "CUP",
+   "Cuban peso",
+   "Cuba",
+   "DOP",
+   "Dominican peso",
+   "Dominican Republic",
+   "FJD",
+   "Fijian dollar",
+   "Fiji",
+   "GYD",
+   "Guyanese dollar",
+   "Guyana",
+   "HKD",
+   "Hong Kong dollar",
+   "Hong Kong",
+   "JMD",
+   "Jamaican dollar",
+   "Jamaica",
+   "KYD",
+   "Cayman Islands dollar",
+   "Cayman Islands",
+   "LRD",
+   "Liberian dollar",
+   "Liberia",
+   "MOP",
+   "Macanese pataca",
+   "Macau",
+   "MXN",
+   "Mexican peso",
+   "Mexico",
+   "NAD",
+   "Namibian dollar",
+   "Namibia",
+   "NZD",
+   "New Zealand dollar",
+   "New Zealand",
+   "Cook Islands",
+   "Niue",
+   "Pitcairn Islands",
+   "Tokelau",
+   "SBD",
+   "Solomon Islands dollar",
+   "Solomon Islands",
+   "SGD",
+   "Singapore dollar",
+   "Singapore",
+   "SRD",
+   "Surinamese dollar",
+   "Suriname",
+   "TTD",
+   "Trinidad and Tobago dollar",
+   "Trinidad and Tobago",
+   "TWD",
+   "New Taiwan dollar",
+   "Taiwan",
+   "USD",
+   "United States dollar",
+   "United States",
+   "Ecuador",
+   "El Salvador",
+   "Panama",
+   "Timor-Leste",
+   "Zimbabwe",
+   "Puerto Rico",
+   "Marshall Islands",
+   "Micronesia",
+   "Palau",
+   "British Virgin Islands",
+   "Turks and Caicos Islands",
+   "Caribbean Netherlands",
+   "UYU",
+   "Uruguayan peso",
+   "Uruguay",
+   "XCD",
+   "East Caribbean dollar",
+   "Antigua and Barbuda",
+   "Dominica",
+   "Grenada",
+   "Saint Kitts and Nevis",
+   "Saint Lucia",
+   "Saint Vincent and the Grenadines",
+   "Anguilla",
+   "Montserrat",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "florin",
+  "category": "Currency",
+  "tags": [
+   "AWG",
+   "Aruban florin",
+   "Aruba",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-florin",
+  "category": "Currency",
+  "tags": [
+   "AWG",
+   "Aruban florin",
+   "Aruba",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-florin",
+  "category": "Currency",
+  "tags": [
+   "AWG",
+   "Aruban florin",
+   "Aruba",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "manat",
+  "category": "Currency",
+  "tags": [
+   "AZN",
+   "Azerbaijani manat",
+   "Azerbaijan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-manat",
+  "category": "Currency",
+  "tags": [
+   "AZN",
+   "Azerbaijani manat",
+   "Azerbaijan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-manat",
+  "category": "Currency",
+  "tags": [
+   "AZN",
+   "Azerbaijani manat",
+   "Azerbaijan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-km",
+  "category": "Currency",
+  "tags": [
+   "BAM",
+   "Convertible mark",
+   "Bosnia and Herzegovina",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-km",
+  "category": "Currency",
+  "tags": [
+   "BAM",
+   "Convertible mark",
+   "Bosnia and Herzegovina",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-km",
+  "category": "Currency",
+  "tags": [
+   "BAM",
+   "Convertible mark",
+   "Bosnia and Herzegovina",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-tk",
+  "category": "Currency",
+  "tags": [
+   "BDT",
+   "Bangladeshi taka",
+   "Bangladesh",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-tk",
+  "category": "Currency",
+  "tags": [
+   "BDT",
+   "Bangladeshi taka",
+   "Bangladesh",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-tk",
+  "category": "Currency",
+  "tags": [
+   "BDT",
+   "Bangladeshi taka",
+   "Bangladesh",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-bd",
+  "category": "Currency",
+  "tags": [
+   "BHD",
+   "Bahraini dinar",
+   "Bahrain",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-bd",
+  "category": "Currency",
+  "tags": [
+   "BHD",
+   "Bahraini dinar",
+   "Bahrain",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-bd",
+  "category": "Currency",
+  "tags": [
+   "BHD",
+   "Bahraini dinar",
+   "Bahrain",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-fbu",
+  "category": "Currency",
+  "tags": [
+   "BIF",
+   "Burundian franc",
+   "Burundi",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "banknote-fbu",
+  "category": "Currency",
+  "tags": [
+   "BIF",
+   "Burundian franc",
+   "Burundi",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-bs",
+  "category": "Currency",
+  "tags": [
+   "BOB",
+   "Bolivian boliviano",
+   "Bolivia",
+   "VES",
+   "Venezuelan bolívar",
+   "Venezuela",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-bs",
+  "category": "Currency",
+  "tags": [
+   "BOB",
+   "Bolivian boliviano",
+   "Bolivia",
+   "VES",
+   "Venezuelan bolívar",
+   "Venezuela",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-bs",
+  "category": "Currency",
+  "tags": [
+   "BOB",
+   "Bolivian boliviano",
+   "Bolivia",
+   "VES",
+   "Venezuelan bolívar",
+   "Venezuela",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-r-dollar",
+  "category": "Currency",
+  "tags": [
+   "BRL",
+   "Brazilian real",
+   "Brazil",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-r-dollar",
+  "category": "Currency",
+  "tags": [
+   "BRL",
+   "Brazilian real",
+   "Brazil",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-r-dollar",
+  "category": "Currency",
+  "tags": [
+   "BRL",
+   "Brazilian real",
+   "Brazil",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-nu",
+  "category": "Currency",
+  "tags": [
+   "BTN",
+   "Bhutanese ngultrum",
+   "Bhutan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-nu",
+  "category": "Currency",
+  "tags": [
+   "BTN",
+   "Bhutanese ngultrum",
+   "Bhutan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-nu",
+  "category": "Currency",
+  "tags": [
+   "BTN",
+   "Bhutanese ngultrum",
+   "Bhutan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-p",
+  "category": "Currency",
+  "tags": [
+   "BWP",
+   "Botswana pula",
+   "Botswana",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-p",
+  "category": "Currency",
+  "tags": [
+   "BWP",
+   "Botswana pula",
+   "Botswana",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-p",
+  "category": "Currency",
+  "tags": [
+   "BWP",
+   "Botswana pula",
+   "Botswana",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-br",
+  "category": "Currency",
+  "tags": [
+   "BYN",
+   "Belarusian ruble",
+   "Belarus",
+   "ETB",
+   "Ethiopian birr",
+   "Ethiopia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-br",
+  "category": "Currency",
+  "tags": [
+   "BYN",
+   "Belarusian ruble",
+   "Belarus",
+   "ETB",
+   "Ethiopian birr",
+   "Ethiopia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-br",
+  "category": "Currency",
+  "tags": [
+   "BYN",
+   "Belarusian ruble",
+   "Belarus",
+   "ETB",
+   "Ethiopian birr",
+   "Ethiopia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-fc",
+  "category": "Currency",
+  "tags": [
+   "CDF",
+   "Congolese franc",
+   "Democratic Republic of the Congo",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-fc",
+  "category": "Currency",
+  "tags": [
+   "CDF",
+   "Congolese franc",
+   "Democratic Republic of the Congo",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-fc",
+  "category": "Currency",
+  "tags": [
+   "CDF",
+   "Congolese franc",
+   "Democratic Republic of the Congo",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-fr",
+  "category": "Currency",
+  "tags": [
+   "CHF",
+   "Swiss franc",
+   "Switzerland",
+   "Liechtenstein",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-fr",
+  "category": "Currency",
+  "tags": [
+   "CHF",
+   "Swiss franc",
+   "Switzerland",
+   "Liechtenstein",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-fr",
+  "category": "Currency",
+  "tags": [
+   "CHF",
+   "Swiss franc",
+   "Switzerland",
+   "Liechtenstein",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "yen",
+  "category": "Currency",
+  "tags": [
+   "CNY",
+   "Chinese yuan renminbi",
+   "China",
+   "JPY",
+   "Japanese yen",
+   "Japan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-yen",
+  "category": "Currency",
+  "tags": [
+   "CNY",
+   "Chinese yuan renminbi",
+   "China",
+   "JPY",
+   "Japanese yen",
+   "Japan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-yen",
+  "category": "Currency",
+  "tags": [
+   "CNY",
+   "Chinese yuan renminbi",
+   "China",
+   "JPY",
+   "Japanese yen",
+   "Japan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "colon",
+  "category": "Currency",
+  "tags": [
+   "CRC",
+   "Costa Rican colón",
+   "Costa Rica",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-colon",
+  "category": "Currency",
+  "tags": [
+   "CRC",
+   "Costa Rican colón",
+   "Costa Rica",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-colon",
+  "category": "Currency",
+  "tags": [
+   "CRC",
+   "Costa Rican colón",
+   "Costa Rica",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-esc",
+  "category": "Currency",
+  "tags": [
+   "CVE",
+   "Cape Verdean escudo",
+   "Cape Verde",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "banknote-esc",
+  "category": "Currency",
+  "tags": [
+   "CVE",
+   "Cape Verdean escudo",
+   "Cape Verde",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-kc",
+  "category": "Currency",
+  "tags": [
+   "CZK",
+   "Czech koruna",
+   "Czechia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-kc",
+  "category": "Currency",
+  "tags": [
+   "CZK",
+   "Czech koruna",
+   "Czechia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-kc",
+  "category": "Currency",
+  "tags": [
+   "CZK",
+   "Czech koruna",
+   "Czechia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-fdj",
+  "category": "Currency",
+  "tags": [
+   "DJF",
+   "Djiboutian franc",
+   "Djibouti",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-fdj",
+  "category": "Currency",
+  "tags": [
+   "DJF",
+   "Djiboutian franc",
+   "Djibouti",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-fdj",
+  "category": "Currency",
+  "tags": [
+   "DJF",
+   "Djiboutian franc",
+   "Djibouti",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-kr",
+  "category": "Currency",
+  "tags": [
+   "DKK",
+   "Danish krone",
+   "Denmark",
+   "Greenland",
+   "Faroe Islands",
+   "ISK",
+   "Icelandic króna",
+   "Iceland",
+   "NOK",
+   "Norwegian krone",
+   "Norway",
+   "Svalbard",
+   "SEK",
+   "Swedish krona",
+   "Sweden",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-kr",
+  "category": "Currency",
+  "tags": [
+   "DKK",
+   "Danish krone",
+   "Denmark",
+   "Greenland",
+   "Faroe Islands",
+   "ISK",
+   "Icelandic króna",
+   "Iceland",
+   "NOK",
+   "Norwegian krone",
+   "Norway",
+   "Svalbard",
+   "SEK",
+   "Swedish krona",
+   "Sweden",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-kr",
+  "category": "Currency",
+  "tags": [
+   "DKK",
+   "Danish krone",
+   "Denmark",
+   "Greenland",
+   "Faroe Islands",
+   "ISK",
+   "Icelandic króna",
+   "Iceland",
+   "NOK",
+   "Norwegian krone",
+   "Norway",
+   "Svalbard",
+   "SEK",
+   "Swedish krona",
+   "Sweden",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-da",
+  "category": "Currency",
+  "tags": [
+   "DZD",
+   "Algerian dinar",
+   "Algeria",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-da",
+  "category": "Currency",
+  "tags": [
+   "DZD",
+   "Algerian dinar",
+   "Algeria",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-da",
+  "category": "Currency",
+  "tags": [
+   "DZD",
+   "Algerian dinar",
+   "Algeria",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "pound",
+  "category": "Currency",
+  "tags": [
+   "EGP",
+   "Egyptian pound",
+   "Egypt",
+   "FKP",
+   "Falkland Islands pound",
+   "Falkland Islands",
+   "GBP",
+   "Pound sterling",
+   "United Kingdom",
+   "Isle of Man",
+   "Jersey",
+   "Guernsey",
+   "GIP",
+   "Gibraltar pound",
+   "Gibraltar",
+   "LBP",
+   "Lebanese pound",
+   "Lebanon",
+   "SDG",
+   "Sudanese pound",
+   "Sudan",
+   "SHP",
+   "Saint Helena pound",
+   "Saint Helena",
+   "SSP",
+   "South Sudanese pound",
+   "South Sudan",
+   "SYP",
+   "Syrian pound",
+   "Syria",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-pound",
+  "category": "Currency",
+  "tags": [
+   "EGP",
+   "Egyptian pound",
+   "Egypt",
+   "FKP",
+   "Falkland Islands pound",
+   "Falkland Islands",
+   "GBP",
+   "Pound sterling",
+   "United Kingdom",
+   "Isle of Man",
+   "Jersey",
+   "Guernsey",
+   "GIP",
+   "Gibraltar pound",
+   "Gibraltar",
+   "LBP",
+   "Lebanese pound",
+   "Lebanon",
+   "SDG",
+   "Sudanese pound",
+   "Sudan",
+   "SHP",
+   "Saint Helena pound",
+   "Saint Helena",
+   "SSP",
+   "South Sudanese pound",
+   "South Sudan",
+   "SYP",
+   "Syrian pound",
+   "Syria",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-pound",
+  "category": "Currency",
+  "tags": [
+   "EGP",
+   "Egyptian pound",
+   "Egypt",
+   "FKP",
+   "Falkland Islands pound",
+   "Falkland Islands",
+   "GBP",
+   "Pound sterling",
+   "United Kingdom",
+   "Isle of Man",
+   "Jersey",
+   "Guernsey",
+   "GIP",
+   "Gibraltar pound",
+   "Gibraltar",
+   "LBP",
+   "Lebanese pound",
+   "Lebanon",
+   "SDG",
+   "Sudanese pound",
+   "Sudan",
+   "SHP",
+   "Saint Helena pound",
+   "Saint Helena",
+   "SSP",
+   "South Sudanese pound",
+   "South Sudan",
+   "SYP",
+   "Syrian pound",
+   "Syria",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-nfk",
+  "category": "Currency",
+  "tags": [
+   "ERN",
+   "Eritrean nakfa",
+   "Eritrea",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "banknote-nfk",
+  "category": "Currency",
+  "tags": [
+   "ERN",
+   "Eritrean nakfa",
+   "Eritrea",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "euro",
+  "category": "Currency",
+  "tags": [
+   "EUR",
+   "Euro",
+   "Eurozone",
+   "Austria",
+   "Belgium",
+   "Bulgaria",
+   "Croatia",
+   "Cyprus",
+   "Estonia",
+   "Finland",
+   "France",
+   "Germany",
+   "Greece",
+   "Ireland",
+   "Italy",
+   "Latvia",
+   "Lithuania",
+   "Luxembourg",
+   "Malta",
+   "Netherlands",
+   "Portugal",
+   "Slovakia",
+   "Slovenia",
+   "Spain",
+   "Andorra",
+   "Monaco",
+   "San Marino",
+   "Vatican City",
+   "Montenegro",
+   "Kosovo",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-euro",
+  "category": "Currency",
+  "tags": [
+   "EUR",
+   "Euro",
+   "Eurozone",
+   "Austria",
+   "Belgium",
+   "Bulgaria",
+   "Croatia",
+   "Cyprus",
+   "Estonia",
+   "Finland",
+   "France",
+   "Germany",
+   "Greece",
+   "Ireland",
+   "Italy",
+   "Latvia",
+   "Lithuania",
+   "Luxembourg",
+   "Malta",
+   "Netherlands",
+   "Portugal",
+   "Slovakia",
+   "Slovenia",
+   "Spain",
+   "Andorra",
+   "Monaco",
+   "San Marino",
+   "Vatican City",
+   "Montenegro",
+   "Kosovo",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-euro",
+  "category": "Currency",
+  "tags": [
+   "EUR",
+   "Euro",
+   "Eurozone",
+   "Austria",
+   "Belgium",
+   "Bulgaria",
+   "Croatia",
+   "Cyprus",
+   "Estonia",
+   "Finland",
+   "France",
+   "Germany",
+   "Greece",
+   "Ireland",
+   "Italy",
+   "Latvia",
+   "Lithuania",
+   "Luxembourg",
+   "Malta",
+   "Netherlands",
+   "Portugal",
+   "Slovakia",
+   "Slovenia",
+   "Spain",
+   "Andorra",
+   "Monaco",
+   "San Marino",
+   "Vatican City",
+   "Montenegro",
+   "Kosovo",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "lari",
+  "category": "Currency",
+  "tags": [
+   "GEL",
+   "Georgian lari",
+   "Georgia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-lari",
+  "category": "Currency",
+  "tags": [
+   "GEL",
+   "Georgian lari",
+   "Georgia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-lari",
+  "category": "Currency",
+  "tags": [
+   "GEL",
+   "Georgian lari",
+   "Georgia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "cedi",
+  "category": "Currency",
+  "tags": [
+   "GHS",
+   "Ghanaian cedi",
+   "Ghana",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-cedi",
+  "category": "Currency",
+  "tags": [
+   "GHS",
+   "Ghanaian cedi",
+   "Ghana",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-cedi",
+  "category": "Currency",
+  "tags": [
+   "GHS",
+   "Ghanaian cedi",
+   "Ghana",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-d",
+  "category": "Currency",
+  "tags": [
+   "GMD",
+   "Gambian dalasi",
+   "Gambia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-d",
+  "category": "Currency",
+  "tags": [
+   "GMD",
+   "Gambian dalasi",
+   "Gambia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-d",
+  "category": "Currency",
+  "tags": [
+   "GMD",
+   "Gambian dalasi",
+   "Gambia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-fg",
+  "category": "Currency",
+  "tags": [
+   "GNF",
+   "Guinean franc",
+   "Guinea",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-fg",
+  "category": "Currency",
+  "tags": [
+   "GNF",
+   "Guinean franc",
+   "Guinea",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-fg",
+  "category": "Currency",
+  "tags": [
+   "GNF",
+   "Guinean franc",
+   "Guinea",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-q",
+  "category": "Currency",
+  "tags": [
+   "GTQ",
+   "Guatemalan quetzal",
+   "Guatemala",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-q",
+  "category": "Currency",
+  "tags": [
+   "GTQ",
+   "Guatemalan quetzal",
+   "Guatemala",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-q",
+  "category": "Currency",
+  "tags": [
+   "GTQ",
+   "Guatemalan quetzal",
+   "Guatemala",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-g",
+  "category": "Currency",
+  "tags": [
+   "HTG",
+   "Haitian gourde",
+   "Haiti",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-g",
+  "category": "Currency",
+  "tags": [
+   "HTG",
+   "Haitian gourde",
+   "Haiti",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-g",
+  "category": "Currency",
+  "tags": [
+   "HTG",
+   "Haitian gourde",
+   "Haiti",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-ft",
+  "category": "Currency",
+  "tags": [
+   "HUF",
+   "Hungarian forint",
+   "Hungary",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-ft",
+  "category": "Currency",
+  "tags": [
+   "HUF",
+   "Hungarian forint",
+   "Hungary",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-ft",
+  "category": "Currency",
+  "tags": [
+   "HUF",
+   "Hungarian forint",
+   "Hungary",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-rp",
+  "category": "Currency",
+  "tags": [
+   "IDR",
+   "Indonesian rupiah",
+   "Indonesia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-rp",
+  "category": "Currency",
+  "tags": [
+   "IDR",
+   "Indonesian rupiah",
+   "Indonesia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-rp",
+  "category": "Currency",
+  "tags": [
+   "IDR",
+   "Indonesian rupiah",
+   "Indonesia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "shekel",
+  "category": "Currency",
+  "tags": [
+   "ILS",
+   "Israeli new shekel",
+   "Israel",
+   "Palestine",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-shekel",
+  "category": "Currency",
+  "tags": [
+   "ILS",
+   "Israeli new shekel",
+   "Israel",
+   "Palestine",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-shekel",
+  "category": "Currency",
+  "tags": [
+   "ILS",
+   "Israeli new shekel",
+   "Israel",
+   "Palestine",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "rupee-indian",
+  "category": "Currency",
+  "tags": [
+   "INR",
+   "Indian rupee",
+   "India",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-rupee-indian",
+  "category": "Currency",
+  "tags": [
+   "INR",
+   "Indian rupee",
+   "India",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-rupee-indian",
+  "category": "Currency",
+  "tags": [
+   "INR",
+   "Indian rupee",
+   "India",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-iqd",
+  "category": "Currency",
+  "tags": [
+   "IQD",
+   "Iraqi dinar",
+   "Iraq",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-iqd",
+  "category": "Currency",
+  "tags": [
+   "IQD",
+   "Iraqi dinar",
+   "Iraq",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-iqd",
+  "category": "Currency",
+  "tags": [
+   "IQD",
+   "Iraqi dinar",
+   "Iraq",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-irr",
+  "category": "Currency",
+  "tags": [
+   "IRR",
+   "Iranian rial",
+   "Iran",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-irr",
+  "category": "Currency",
+  "tags": [
+   "IRR",
+   "Iranian rial",
+   "Iran",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-irr",
+  "category": "Currency",
+  "tags": [
+   "IRR",
+   "Iranian rial",
+   "Iran",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-jd",
+  "category": "Currency",
+  "tags": [
+   "JOD",
+   "Jordanian dinar",
+   "Jordan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-jd",
+  "category": "Currency",
+  "tags": [
+   "JOD",
+   "Jordanian dinar",
+   "Jordan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-jd",
+  "category": "Currency",
+  "tags": [
+   "JOD",
+   "Jordanian dinar",
+   "Jordan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-ksh",
+  "category": "Currency",
+  "tags": [
+   "KES",
+   "Kenyan shilling",
+   "Kenya",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "banknote-ksh",
+  "category": "Currency",
+  "tags": [
+   "KES",
+   "Kenyan shilling",
+   "Kenya",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-kgs",
+  "category": "Currency",
+  "tags": [
+   "KGS",
+   "Kyrgyz som",
+   "Kyrgyzstan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "currency-khr",
+  "category": "Currency",
+  "tags": [
+   "KHR",
+   "Cambodian riel",
+   "Cambodia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "banknote-khr",
+  "category": "Currency",
+  "tags": [
+   "KHR",
+   "Cambodian riel",
+   "Cambodia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-cf",
+  "category": "Currency",
+  "tags": [
+   "KMF",
+   "Comorian franc",
+   "Comoros",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-cf",
+  "category": "Currency",
+  "tags": [
+   "KMF",
+   "Comorian franc",
+   "Comoros",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-cf",
+  "category": "Currency",
+  "tags": [
+   "KMF",
+   "Comorian franc",
+   "Comoros",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "won",
+  "category": "Currency",
+  "tags": [
+   "KPW",
+   "North Korean won",
+   "North Korea",
+   "KRW",
+   "South Korean won",
+   "South Korea",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-won",
+  "category": "Currency",
+  "tags": [
+   "KPW",
+   "North Korean won",
+   "North Korea",
+   "KRW",
+   "South Korean won",
+   "South Korea",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-won",
+  "category": "Currency",
+  "tags": [
+   "KPW",
+   "North Korean won",
+   "North Korea",
+   "KRW",
+   "South Korean won",
+   "South Korea",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-kd",
+  "category": "Currency",
+  "tags": [
+   "KWD",
+   "Kuwaiti dinar",
+   "Kuwait",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-kd",
+  "category": "Currency",
+  "tags": [
+   "KWD",
+   "Kuwaiti dinar",
+   "Kuwait",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-kd",
+  "category": "Currency",
+  "tags": [
+   "KWD",
+   "Kuwaiti dinar",
+   "Kuwait",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "tenge",
+  "category": "Currency",
+  "tags": [
+   "KZT",
+   "Kazakhstani tenge",
+   "Kazakhstan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-tenge",
+  "category": "Currency",
+  "tags": [
+   "KZT",
+   "Kazakhstani tenge",
+   "Kazakhstan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-tenge",
+  "category": "Currency",
+  "tags": [
+   "KZT",
+   "Kazakhstani tenge",
+   "Kazakhstan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "kip",
+  "category": "Currency",
+  "tags": [
+   "LAK",
+   "Lao kip",
+   "Laos",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-kip",
+  "category": "Currency",
+  "tags": [
+   "LAK",
+   "Lao kip",
+   "Laos",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-kip",
+  "category": "Currency",
+  "tags": [
+   "LAK",
+   "Lao kip",
+   "Laos",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-rs",
+  "category": "Currency",
+  "tags": [
+   "LKR",
+   "Sri Lankan rupee",
+   "Sri Lanka",
+   "MUR",
+   "Mauritian rupee",
+   "Mauritius",
+   "NPR",
+   "Nepalese rupee",
+   "Nepal",
+   "PKR",
+   "Pakistani rupee",
+   "Pakistan",
+   "SCR",
+   "Seychellois rupee",
+   "Seychelles",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-rs",
+  "category": "Currency",
+  "tags": [
+   "LKR",
+   "Sri Lankan rupee",
+   "Sri Lanka",
+   "MUR",
+   "Mauritian rupee",
+   "Mauritius",
+   "NPR",
+   "Nepalese rupee",
+   "Nepal",
+   "PKR",
+   "Pakistani rupee",
+   "Pakistan",
+   "SCR",
+   "Seychellois rupee",
+   "Seychelles",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-rs",
+  "category": "Currency",
+  "tags": [
+   "LKR",
+   "Sri Lankan rupee",
+   "Sri Lanka",
+   "MUR",
+   "Mauritian rupee",
+   "Mauritius",
+   "NPR",
+   "Nepalese rupee",
+   "Nepal",
+   "PKR",
+   "Pakistani rupee",
+   "Pakistan",
+   "SCR",
+   "Seychellois rupee",
+   "Seychelles",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-ld",
+  "category": "Currency",
+  "tags": [
+   "LYD",
+   "Libyan dinar",
+   "Libya",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-ld",
+  "category": "Currency",
+  "tags": [
+   "LYD",
+   "Libyan dinar",
+   "Libya",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-ld",
+  "category": "Currency",
+  "tags": [
+   "LYD",
+   "Libyan dinar",
+   "Libya",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-dh",
+  "category": "Currency",
+  "tags": [
+   "MAD",
+   "Moroccan dirham",
+   "Morocco",
+   "Western Sahara",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-dh",
+  "category": "Currency",
+  "tags": [
+   "MAD",
+   "Moroccan dirham",
+   "Morocco",
+   "Western Sahara",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-dh",
+  "category": "Currency",
+  "tags": [
+   "MAD",
+   "Moroccan dirham",
+   "Morocco",
+   "Western Sahara",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-ar",
+  "category": "Currency",
+  "tags": [
+   "MGA",
+   "Malagasy ariary",
+   "Madagascar",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-ar",
+  "category": "Currency",
+  "tags": [
+   "MGA",
+   "Malagasy ariary",
+   "Madagascar",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-ar",
+  "category": "Currency",
+  "tags": [
+   "MGA",
+   "Malagasy ariary",
+   "Madagascar",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-den",
+  "category": "Currency",
+  "tags": [
+   "MKD",
+   "Macedonian denar",
+   "North Macedonia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "banknote-den",
+  "category": "Currency",
+  "tags": [
+   "MKD",
+   "Macedonian denar",
+   "North Macedonia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-k",
+  "category": "Currency",
+  "tags": [
+   "MMK",
+   "Myanmar kyat",
+   "Myanmar",
+   "PGK",
+   "Papua New Guinean kina",
+   "Papua New Guinea",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-k",
+  "category": "Currency",
+  "tags": [
+   "MMK",
+   "Myanmar kyat",
+   "Myanmar",
+   "PGK",
+   "Papua New Guinean kina",
+   "Papua New Guinea",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-k",
+  "category": "Currency",
+  "tags": [
+   "MMK",
+   "Myanmar kyat",
+   "Myanmar",
+   "PGK",
+   "Papua New Guinean kina",
+   "Papua New Guinea",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "tugrik",
+  "category": "Currency",
+  "tags": [
+   "MNT",
+   "Mongolian tögrög",
+   "Mongolia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-tugrik",
+  "category": "Currency",
+  "tags": [
+   "MNT",
+   "Mongolian tögrög",
+   "Mongolia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-tugrik",
+  "category": "Currency",
+  "tags": [
+   "MNT",
+   "Mongolian tögrög",
+   "Mongolia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-um",
+  "category": "Currency",
+  "tags": [
+   "MRU",
+   "Mauritanian ouguiya",
+   "Mauritania",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-um",
+  "category": "Currency",
+  "tags": [
+   "MRU",
+   "Mauritanian ouguiya",
+   "Mauritania",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-um",
+  "category": "Currency",
+  "tags": [
+   "MRU",
+   "Mauritanian ouguiya",
+   "Mauritania",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-rf",
+  "category": "Currency",
+  "tags": [
+   "MVR",
+   "Maldivian rufiyaa",
+   "Maldives",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-rf",
+  "category": "Currency",
+  "tags": [
+   "MVR",
+   "Maldivian rufiyaa",
+   "Maldives",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-rf",
+  "category": "Currency",
+  "tags": [
+   "MVR",
+   "Maldivian rufiyaa",
+   "Maldives",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-mk",
+  "category": "Currency",
+  "tags": [
+   "MWK",
+   "Malawian kwacha",
+   "Malawi",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-mk",
+  "category": "Currency",
+  "tags": [
+   "MWK",
+   "Malawian kwacha",
+   "Malawi",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-mk",
+  "category": "Currency",
+  "tags": [
+   "MWK",
+   "Malawian kwacha",
+   "Malawi",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-rm",
+  "category": "Currency",
+  "tags": [
+   "MYR",
+   "Malaysian ringgit",
+   "Malaysia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-rm",
+  "category": "Currency",
+  "tags": [
+   "MYR",
+   "Malaysian ringgit",
+   "Malaysia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-rm",
+  "category": "Currency",
+  "tags": [
+   "MYR",
+   "Malaysian ringgit",
+   "Malaysia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-mt",
+  "category": "Currency",
+  "tags": [
+   "MZN",
+   "Mozambican metical",
+   "Mozambique",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-mt",
+  "category": "Currency",
+  "tags": [
+   "MZN",
+   "Mozambican metical",
+   "Mozambique",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-mt",
+  "category": "Currency",
+  "tags": [
+   "MZN",
+   "Mozambican metical",
+   "Mozambique",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "naira",
+  "category": "Currency",
+  "tags": [
+   "NGN",
+   "Nigerian naira",
+   "Nigeria",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-naira",
+  "category": "Currency",
+  "tags": [
+   "NGN",
+   "Nigerian naira",
+   "Nigeria",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-naira",
+  "category": "Currency",
+  "tags": [
+   "NGN",
+   "Nigerian naira",
+   "Nigeria",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-c-dollar",
+  "category": "Currency",
+  "tags": [
+   "NIO",
+   "Nicaraguan córdoba",
+   "Nicaragua",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-c-dollar",
+  "category": "Currency",
+  "tags": [
+   "NIO",
+   "Nicaraguan córdoba",
+   "Nicaragua",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-c-dollar",
+  "category": "Currency",
+  "tags": [
+   "NIO",
+   "Nicaraguan córdoba",
+   "Nicaragua",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-omr",
+  "category": "Currency",
+  "tags": [
+   "OMR",
+   "Omani rial",
+   "Oman",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "currency-b-slash",
+  "category": "Currency",
+  "tags": [
+   "PAB",
+   "Panamanian balboa",
+   "Panama",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-b-slash",
+  "category": "Currency",
+  "tags": [
+   "PAB",
+   "Panamanian balboa",
+   "Panama",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-b-slash",
+  "category": "Currency",
+  "tags": [
+   "PAB",
+   "Panamanian balboa",
+   "Panama",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-s-slash",
+  "category": "Currency",
+  "tags": [
+   "PEN",
+   "Peruvian sol",
+   "Peru",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-s-slash",
+  "category": "Currency",
+  "tags": [
+   "PEN",
+   "Peruvian sol",
+   "Peru",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-s-slash",
+  "category": "Currency",
+  "tags": [
+   "PEN",
+   "Peruvian sol",
+   "Peru",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "peso-philippine",
+  "category": "Currency",
+  "tags": [
+   "PHP",
+   "Philippine peso",
+   "Philippines",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-peso-philippine",
+  "category": "Currency",
+  "tags": [
+   "PHP",
+   "Philippine peso",
+   "Philippines",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-peso-philippine",
+  "category": "Currency",
+  "tags": [
+   "PHP",
+   "Philippine peso",
+   "Philippines",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-zl",
+  "category": "Currency",
+  "tags": [
+   "PLN",
+   "Polish złoty",
+   "Poland",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-zl",
+  "category": "Currency",
+  "tags": [
+   "PLN",
+   "Polish złoty",
+   "Poland",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-zl",
+  "category": "Currency",
+  "tags": [
+   "PLN",
+   "Polish złoty",
+   "Poland",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "guarani",
+  "category": "Currency",
+  "tags": [
+   "PYG",
+   "Paraguayan guaraní",
+   "Paraguay",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-guarani",
+  "category": "Currency",
+  "tags": [
+   "PYG",
+   "Paraguayan guaraní",
+   "Paraguay",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-guarani",
+  "category": "Currency",
+  "tags": [
+   "PYG",
+   "Paraguayan guaraní",
+   "Paraguay",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-qr",
+  "category": "Currency",
+  "tags": [
+   "QAR",
+   "Qatari riyal",
+   "Qatar",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-qr",
+  "category": "Currency",
+  "tags": [
+   "QAR",
+   "Qatari riyal",
+   "Qatar",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-qr",
+  "category": "Currency",
+  "tags": [
+   "QAR",
+   "Qatari riyal",
+   "Qatar",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-lei",
+  "category": "Currency",
+  "tags": [
+   "RON",
+   "Romanian leu",
+   "Romania",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-lei",
+  "category": "Currency",
+  "tags": [
+   "RON",
+   "Romanian leu",
+   "Romania",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-lei",
+  "category": "Currency",
+  "tags": [
+   "RON",
+   "Romanian leu",
+   "Romania",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-din",
+  "category": "Currency",
+  "tags": [
+   "RSD",
+   "Serbian dinar",
+   "Serbia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-din",
+  "category": "Currency",
+  "tags": [
+   "RSD",
+   "Serbian dinar",
+   "Serbia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-din",
+  "category": "Currency",
+  "tags": [
+   "RSD",
+   "Serbian dinar",
+   "Serbia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "ruble",
+  "category": "Currency",
+  "tags": [
+   "RUB",
+   "Russian ruble",
+   "Russia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-ruble",
+  "category": "Currency",
+  "tags": [
+   "RUB",
+   "Russian ruble",
+   "Russia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-ruble",
+  "category": "Currency",
+  "tags": [
+   "RUB",
+   "Russian ruble",
+   "Russia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-frw",
+  "category": "Currency",
+  "tags": [
+   "RWF",
+   "Rwandan franc",
+   "Rwanda",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "currency-sar",
+  "category": "Currency",
+  "tags": [
+   "SAR",
+   "Saudi riyal",
+   "Saudi Arabia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "banknote-sar",
+  "category": "Currency",
+  "tags": [
+   "SAR",
+   "Saudi riyal",
+   "Saudi Arabia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-le",
+  "category": "Currency",
+  "tags": [
+   "SLE",
+   "Sierra Leonean leone",
+   "Sierra Leone",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-le",
+  "category": "Currency",
+  "tags": [
+   "SLE",
+   "Sierra Leonean leone",
+   "Sierra Leone",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-le",
+  "category": "Currency",
+  "tags": [
+   "SLE",
+   "Sierra Leonean leone",
+   "Sierra Leone",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-sh",
+  "category": "Currency",
+  "tags": [
+   "SOS",
+   "Somali shilling",
+   "Somalia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-sh",
+  "category": "Currency",
+  "tags": [
+   "SOS",
+   "Somali shilling",
+   "Somalia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-sh",
+  "category": "Currency",
+  "tags": [
+   "SOS",
+   "Somali shilling",
+   "Somalia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-db",
+  "category": "Currency",
+  "tags": [
+   "STN",
+   "São Tomé and Príncipe dobra",
+   "São Tomé and Príncipe",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-db",
+  "category": "Currency",
+  "tags": [
+   "STN",
+   "São Tomé and Príncipe dobra",
+   "São Tomé and Príncipe",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-db",
+  "category": "Currency",
+  "tags": [
+   "STN",
+   "São Tomé and Príncipe dobra",
+   "São Tomé and Príncipe",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-e",
+  "category": "Currency",
+  "tags": [
+   "SZL",
+   "Swazi lilangeni",
+   "Eswatini",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-e",
+  "category": "Currency",
+  "tags": [
+   "SZL",
+   "Swazi lilangeni",
+   "Eswatini",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-e",
+  "category": "Currency",
+  "tags": [
+   "SZL",
+   "Swazi lilangeni",
+   "Eswatini",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "baht",
+  "category": "Currency",
+  "tags": [
+   "THB",
+   "Thai baht",
+   "Thailand",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-baht",
+  "category": "Currency",
+  "tags": [
+   "THB",
+   "Thai baht",
+   "Thailand",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-baht",
+  "category": "Currency",
+  "tags": [
+   "THB",
+   "Thai baht",
+   "Thailand",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-sm",
+  "category": "Currency",
+  "tags": [
+   "TJS",
+   "Tajikistani somoni",
+   "Tajikistan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-sm",
+  "category": "Currency",
+  "tags": [
+   "TJS",
+   "Tajikistani somoni",
+   "Tajikistan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-sm",
+  "category": "Currency",
+  "tags": [
+   "TJS",
+   "Tajikistani somoni",
+   "Tajikistan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-m",
+  "category": "Currency",
+  "tags": [
+   "TMT",
+   "Turkmenistan manat",
+   "Turkmenistan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-m",
+  "category": "Currency",
+  "tags": [
+   "TMT",
+   "Turkmenistan manat",
+   "Turkmenistan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-m",
+  "category": "Currency",
+  "tags": [
+   "TMT",
+   "Turkmenistan manat",
+   "Turkmenistan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-dt",
+  "category": "Currency",
+  "tags": [
+   "TND",
+   "Tunisian dinar",
+   "Tunisia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-dt",
+  "category": "Currency",
+  "tags": [
+   "TND",
+   "Tunisian dinar",
+   "Tunisia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-dt",
+  "category": "Currency",
+  "tags": [
+   "TND",
+   "Tunisian dinar",
+   "Tunisia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-t-dollar",
+  "category": "Currency",
+  "tags": [
+   "TOP",
+   "Tongan paʻanga",
+   "Tonga",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-t-dollar",
+  "category": "Currency",
+  "tags": [
+   "TOP",
+   "Tongan paʻanga",
+   "Tonga",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-t-dollar",
+  "category": "Currency",
+  "tags": [
+   "TOP",
+   "Tongan paʻanga",
+   "Tonga",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "lira",
+  "category": "Currency",
+  "tags": [
+   "TRY",
+   "Turkish lira",
+   "Turkey",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-lira",
+  "category": "Currency",
+  "tags": [
+   "TRY",
+   "Turkish lira",
+   "Turkey",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-lira",
+  "category": "Currency",
+  "tags": [
+   "TRY",
+   "Turkish lira",
+   "Turkey",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-tsh",
+  "category": "Currency",
+  "tags": [
+   "TZS",
+   "Tanzanian shilling",
+   "Tanzania",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "banknote-tsh",
+  "category": "Currency",
+  "tags": [
+   "TZS",
+   "Tanzanian shilling",
+   "Tanzania",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "hryvnia",
+  "category": "Currency",
+  "tags": [
+   "UAH",
+   "Ukrainian hryvnia",
+   "Ukraine",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-hryvnia",
+  "category": "Currency",
+  "tags": [
+   "UAH",
+   "Ukrainian hryvnia",
+   "Ukraine",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-hryvnia",
+  "category": "Currency",
+  "tags": [
+   "UAH",
+   "Ukrainian hryvnia",
+   "Ukraine",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-ush",
+  "category": "Currency",
+  "tags": [
+   "UGX",
+   "Ugandan shilling",
+   "Uganda",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "banknote-ush",
+  "category": "Currency",
+  "tags": [
+   "UGX",
+   "Ugandan shilling",
+   "Uganda",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-uzs",
+  "category": "Currency",
+  "tags": [
+   "UZS",
+   "Uzbekistani som",
+   "Uzbekistan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "banknote-uzs",
+  "category": "Currency",
+  "tags": [
+   "UZS",
+   "Uzbekistani som",
+   "Uzbekistan",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "dong",
+  "category": "Currency",
+  "tags": [
+   "VND",
+   "Vietnamese đồng",
+   "Vietnam",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-dong",
+  "category": "Currency",
+  "tags": [
+   "VND",
+   "Vietnamese đồng",
+   "Vietnam",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-dong",
+  "category": "Currency",
+  "tags": [
+   "VND",
+   "Vietnamese đồng",
+   "Vietnam",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-vt",
+  "category": "Currency",
+  "tags": [
+   "VUV",
+   "Vanuatu vatu",
+   "Vanuatu",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-vt",
+  "category": "Currency",
+  "tags": [
+   "VUV",
+   "Vanuatu vatu",
+   "Vanuatu",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-vt",
+  "category": "Currency",
+  "tags": [
+   "VUV",
+   "Vanuatu vatu",
+   "Vanuatu",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-t",
+  "category": "Currency",
+  "tags": [
+   "WST",
+   "Samoan tālā",
+   "Samoa",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-t",
+  "category": "Currency",
+  "tags": [
+   "WST",
+   "Samoan tālā",
+   "Samoa",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-t",
+  "category": "Currency",
+  "tags": [
+   "WST",
+   "Samoan tālā",
+   "Samoa",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-cfa",
+  "category": "Currency",
+  "tags": [
+   "XAF",
+   "Central African CFA franc",
+   "Cameroon",
+   "Central African Republic",
+   "Chad",
+   "Republic of the Congo",
+   "Equatorial Guinea",
+   "Gabon",
+   "XOF",
+   "West African CFA franc",
+   "Benin",
+   "Burkina Faso",
+   "Côte d’Ivoire",
+   "Guinea-Bissau",
+   "Mali",
+   "Niger",
+   "Senegal",
+   "Togo",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "banknote-cfa",
+  "category": "Currency",
+  "tags": [
+   "XAF",
+   "Central African CFA franc",
+   "Cameroon",
+   "Central African Republic",
+   "Chad",
+   "Republic of the Congo",
+   "Equatorial Guinea",
+   "Gabon",
+   "XOF",
+   "West African CFA franc",
+   "Benin",
+   "Burkina Faso",
+   "Côte d’Ivoire",
+   "Guinea-Bissau",
+   "Mali",
+   "Niger",
+   "Senegal",
+   "Togo",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-cg",
+  "category": "Currency",
+  "tags": [
+   "XCG",
+   "Caribbean guilder",
+   "Curaçao",
+   "Sint Maarten",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-cg",
+  "category": "Currency",
+  "tags": [
+   "XCG",
+   "Caribbean guilder",
+   "Curaçao",
+   "Sint Maarten",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-cg",
+  "category": "Currency",
+  "tags": [
+   "XCG",
+   "Caribbean guilder",
+   "Curaçao",
+   "Sint Maarten",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-f",
+  "category": "Currency",
+  "tags": [
+   "XPF",
+   "CFP franc",
+   "French Polynesia",
+   "New Caledonia",
+   "Wallis and Futuna",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-f",
+  "category": "Currency",
+  "tags": [
+   "XPF",
+   "CFP franc",
+   "French Polynesia",
+   "New Caledonia",
+   "Wallis and Futuna",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-f",
+  "category": "Currency",
+  "tags": [
+   "XPF",
+   "CFP franc",
+   "French Polynesia",
+   "New Caledonia",
+   "Wallis and Futuna",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-yer",
+  "category": "Currency",
+  "tags": [
+   "YER",
+   "Yemeni rial",
+   "Yemen",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "banknote-yer",
+  "category": "Currency",
+  "tags": [
+   "YER",
+   "Yemeni rial",
+   "Yemen",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-r",
+  "category": "Currency",
+  "tags": [
+   "ZAR",
+   "South African rand",
+   "South Africa",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-r",
+  "category": "Currency",
+  "tags": [
+   "ZAR",
+   "South African rand",
+   "South Africa",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-r",
+  "category": "Currency",
+  "tags": [
+   "ZAR",
+   "South African rand",
+   "South Africa",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-zk",
+  "category": "Currency",
+  "tags": [
+   "ZMW",
+   "Zambian kwacha",
+   "Zambia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-zk",
+  "category": "Currency",
+  "tags": [
+   "ZMW",
+   "Zambian kwacha",
+   "Zambia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-zk",
+  "category": "Currency",
+  "tags": [
+   "ZMW",
+   "Zambian kwacha",
+   "Zambia",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency-zig",
+  "category": "Currency",
+  "tags": [
+   "ZWG",
+   "Zimbabwe Gold",
+   "Zimbabwe",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-zig",
+  "category": "Currency",
+  "tags": [
+   "ZWG",
+   "Zimbabwe Gold",
+   "Zimbabwe",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-zig",
+  "category": "Currency",
+  "tags": [
+   "ZWG",
+   "Zimbabwe Gold",
+   "Zimbabwe",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "bitcoin",
+  "category": "Currency",
+  "tags": [
+   "BTC",
+   "Bitcoin",
+   "cryptocurrency",
+   "crypto",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-bitcoin",
+  "category": "Currency",
+  "tags": [
+   "BTC",
+   "Bitcoin",
+   "cryptocurrency",
+   "crypto",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-bitcoin",
+  "category": "Currency",
+  "tags": [
+   "BTC",
+   "Bitcoin",
+   "cryptocurrency",
+   "crypto",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "currency",
+  "category": "Currency",
+  "tags": [
+   "XXX",
+   "Generic currency sign",
+   "money",
+   "price",
+   "any currency",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line"
+  ]
+ },
+ {
+  "name": "coin-currency",
+  "category": "Currency",
+  "tags": [
+   "XXX",
+   "Generic currency sign",
+   "money",
+   "price",
+   "any currency",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ },
+ {
+  "name": "banknote-currency",
+  "category": "Currency",
+  "tags": [
+   "XXX",
+   "Generic currency sign",
+   "money",
+   "price",
+   "any currency",
+   "money",
+   "currency"
+  ],
+  "base": null,
+  "kind": "base",
+  "styles": [
+   "line",
+   "solid",
+   "duotone"
+  ]
+ }
+]

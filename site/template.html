@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gridline Icons</title>
+<meta name="claude:search" content="A free, open-source icon library preview: search and browse line, solid and duotone icons drawn on a 24px grid. Pick an icon to see it large on its keyline grid, change size and stroke weight, and copy the SVG or React code. Similar to Lucide, Tabler or Phosphor icon browsers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a tool for developers, quiet and exact
+   IDEA a type foundry's specimen sheet for icons, each glyph on its drafting grid
+   PICTURE the selected icon drawn huge on its 24px keyline grid, live with style and weight
+   COLOUR plum-black ground, white ink, rose for the selected glyph and actions, dusk for grid lines
+   TYPE Inter Tight 300 for the title and figures, Inter for text
+   LAYOUT laptop: header with figures, toolbar, grid left and sticky inspector right; phone: title, inspector, controls, grid */
+:root{color-scheme:dark;--bg:#1a0f1f;--panel:#241629;--line:#3a2740;--ink:#fff;--soft:#cbbcd2;--rose:#ff8fa3;--dusk:#8f7aa8}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--rose)}
+button,input{font:inherit;color:inherit}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-inline:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+h1{font:300 clamp(40px,6vw,64px)/1.02 "Inter Tight",Inter,sans-serif;letter-spacing:-.03em;margin:0 0 12px}
+.lede{color:var(--soft);max-width:34em;margin:0}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(7em,1fr));gap:16px;margin:0}
+.figs div{border-top:1px solid var(--line);padding-top:10px}
+.figs dt{color:var(--soft);font-size:14px}
+.figs dd{margin:0;font:300 clamp(30px,3.6vw,44px)/1.1 "Inter Tight",sans-serif;font-variant-numeric:tabular-nums}
+.note{color:var(--soft);font-size:14px;margin:14px 0 0}
+.tools{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-block:1px solid var(--line);padding-block:12px}
+.tools .wrap{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.search{flex:1 1 220px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);padding:0 14px;font-size:16px}
+.search:focus-visible,button:focus-visible,input:focus-visible,.tile:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{height:42px;padding:0 14px;border:0;background:none;cursor:pointer;color:var(--soft)}
+.seg button[aria-pressed=true]{background:var(--rose);color:#2a0c14;font-weight:600}
+label.rng{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--soft);white-space:nowrap}
+input[type=range]{accent-color:var(--rose);width:110px;height:44px}
+label.chk{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--soft);min-height:44px;cursor:pointer}
+input[type=checkbox]{accent-color:var(--rose);width:18px;height:18px}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px;scrollbar-width:thin}
+.cats button{flex:none;height:36px;padding:0 12px;border-radius:18px;border:1px solid var(--line);background:none;cursor:pointer;color:var(--soft);font-size:14px;white-space:nowrap}
+.cats button[aria-pressed=true]{border-color:var(--rose);color:var(--ink)}
+.cats span{color:var(--dusk);margin-left:6px;font-variant-numeric:tabular-nums}
+main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}
+.count{color:var(--soft);font-size:14px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:6px}
+.tile{display:grid;justify-items:center;align-content:center;gap:8px;height:104px;padding:10px 4px;border-radius:10px;border:1px solid transparent;background:var(--panel);cursor:pointer;color:var(--ink)}
+.tile:hover{border-color:var(--line)}
+.tile[aria-selected=true]{border-color:var(--rose);color:var(--rose)}
+.tile span{font-size:12px;color:var(--soft);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 4px}
+.empty{color:var(--soft);padding:40px 0}
+.insp{position:sticky;top:96px;background:var(--panel);border-radius:14px;padding:18px;display:grid;gap:14px}
+.stage{aspect-ratio:1;width:100%;border-radius:10px;background:var(--bg)}
+.stage .glyph{color:var(--rose)}
+.insp h2{font:500 22px/1.2 "Inter Tight",sans-serif;margin:0;overflow-wrap:anywhere}
+.meta{color:var(--soft);font-size:14px;margin:0}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.btns button{height:44px;border-radius:10px;border:1px solid var(--line);background:none;cursor:pointer}
+.btns button:hover{border-color:var(--rose)}
+.btns .main{grid-column:1/-1;background:var(--rose);color:#2a0c14;border-color:var(--rose);font-weight:600}
+.vars{display:flex;flex-wrap:wrap;gap:6px}
+.vars button{width:44px;height:44px;border-radius:8px;border:1px solid var(--line);background:none;cursor:pointer;display:grid;place-items:center}
+.vars button[aria-pressed=true]{border-color:var(--rose);color:var(--rose)}
+pre{margin:0;background:var(--bg);border-radius:8px;padding:10px;font-size:13px;color:var(--soft);white-space:pre-wrap;overflow-wrap:anywhere;max-height:7.5em;overflow:auto}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer h2{font:300 clamp(28px,3.4vw,40px)/1.1 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px 28px;list-style:none;padding:0;margin:22px 0 0}
+.links li{border-top:1px solid var(--line);padding-top:10px}
+.links a{font-weight:600;text-decoration:none}
+.links a:hover{text-decoration:underline}
+.links p{margin:4px 0 0;color:var(--soft);font-size:14px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600;transition:.2s;pointer-events:none;z-index:9}
+.toast.on{opacity:1;transform:translateX(-50%)}
+@media(max-width:900px){main .wrap{grid-template-columns:minmax(0,1fr)}.insp{position:static;grid-template-columns:150px minmax(0,1fr);align-items:start;order:-1}.insp .stage{grid-row:span 3}.insp>*:not(.stage){grid-column:2}.insp pre,.insp .vars{grid-column:1/-1}}
+@media(max-width:600px){.tools{position:static}header .wrap{grid-template-columns:minmax(0,1fr)}.insp{grid-template-columns:110px minmax(0,1fr);gap:10px 14px}.grid{grid-template-columns:repeat(auto-fill,minmax(80px,1fr))}.tile{height:92px}label.rng span{display:none}input[type=range]{width:90px}}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div>
+      <h1>Gridline Icons</h1>
+      <p class="lede">Free, open-source icons drawn on a 24px grid with a 2px stroke, in line, solid and duotone, with a sign for every world currency. Copy the SVG, or use the React components.</p>
+      <p class="note">Proof of concept: the first batch of drawings, released under the MIT license.</p>
+    </div>
+    <dl class="figs" id="figs"></dl>
+  </div>
+</header>
+
+<div class="tools band" style="padding-block:12px">
+  <div class="wrap">
+    <input class="search" id="q" type="search" placeholder="Search icons or currencies, e.g. naira, NGN, file" aria-label="Search icons" autocomplete="off">
+    <div class="seg" role="group" aria-label="Style" id="styles">
+      <button data-s="line" aria-pressed="true">Line</button><button data-s="solid" aria-pressed="false">Solid</button><button data-s="duotone" aria-pressed="false">Duotone</button>
+    </div>
+    <label class="rng"><span>Size</span><input id="size" type="range" min="16" max="48" step="4" value="28" aria-label="Icon size"><output id="sizeOut">28px</output></label>
+    <label class="rng"><span>Stroke</span><input id="weight" type="range" min="1" max="3" step="0.25" value="2" aria-label="Stroke weight"><output id="weightOut">2</output></label>
+    <label class="chk"><input id="showVars" type="checkbox" checked> Variants</label>
+  </div>
+</div>
+
+<main class="band" style="padding-top:8px">
+  <div class="wrap">
+    <section aria-label="Icons">
+      <div class="cats" id="cats" role="group" aria-label="Categories"></div>
+      <p class="count" id="count"></p>
+      <div class="grid" id="grid" role="listbox" aria-label="Icons"></div>
+    </section>
+    <aside class="insp" id="insp" aria-live="polite">
+      <svg class="stage" id="stage" viewBox="-2 -2 28 28" aria-hidden="true"></svg>
+      <h2 id="iName"></h2>
+      <p class="meta" id="iMeta"></p>
+      <div class="btns">
+        <button class="main" id="cpSvg">Copy SVG</button>
+        <button id="cpJsx">Copy React</button>
+        <button id="cpName">Copy name</button>
+      </div>
+      <div class="vars" id="vars" role="group" aria-label="Variants"></div>
+      <pre id="code"></pre>
+    </aside>
+  </div>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <h2>More icons elsewhere</h2>
+    <p class="lede">Need something we haven't drawn yet? These libraries are worth a look. Check each one's license before you ship.</p>
+    <ul class="links" id="links"></ul>
+    <p class="note">Gridline Icons is free under the MIT license. SVG files live in the repository's dist/svg folder.</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const D = /*__DATA__*/[];
+const CATS = /*__CATS__*/[];
+const STATS = /*__STATS__*/{};
+const LINKS = [
+  ['Lucide', 'https://lucide.dev', 'About 1,600 clean line icons, ISC license. The closest match in style.'],
+  ['Tabler Icons', 'https://tabler.io/icons', 'Nearly 6,000 line and filled icons, MIT license.'],
+  ['Phosphor', 'https://phosphoricons.com', 'About 1,500 icons in six weights, from thin to duotone. MIT license.'],
+  ['Heroicons', 'https://heroicons.com', 'About 300 polished icons from the Tailwind CSS team, MIT license.'],
+  ['Iconoir', 'https://iconoir.com', 'About 1,600 line icons, MIT license.'],
+  ['Material Symbols', 'https://fonts.google.com/icons', 'Google’s set of over 3,000 icons as a variable font, Apache 2.0.'],
+  ['Simple Icons', 'https://simpleicons.org', 'Over 3,000 brand logos as SVG. Each brand’s own guidelines apply.'],
+  ['Keyline Icons', 'https://keylineicons.com', '2,429 icons for shadcn/ui in four styles, rounded or sharp. MIT license.'],
+  ['Neat Icons', 'https://neaticons.com', '1,431 icons in six styles. 201 are free; the full set is a one-time purchase.'],
+  ['AI Canvas', 'https://aicanvas.me/icons', '1,009 icons with a strong AI and dev set. Line is free with credit, other styles are premium.'],
+];
+const ATTR = 'xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"';
+const icons = D.map(([name, c, tags, base, line, solid, duo]) => ({ name, cat: CATS[c], tags, base, svg: { line, solid, duotone: duo }, hay: (name + ' ' + tags + ' ' + CATS[c]).toLowerCase() }));
+const byName = new Map(icons.map(i => [i.name, i]));
+const $ = id => document.getElementById(id);
+let st = { q: '', style: 'line', size: 28, weight: 2, cat: 'All', vars: true, sel: 'naira' };
+try { Object.assign(st, JSON.parse(localStorage.getItem('gridline-ui') || '{}')); } catch (e) {}
+if (!byName.has(st.sel)) st.sel = 'naira';
+const save = () => { try { localStorage.setItem('gridline-ui', JSON.stringify({ style: st.style, size: st.size, weight: st.weight, vars: st.vars, sel: st.sel })); } catch (e) {} };
+
+const inner = (ic, style) => ic.svg[style] || ic.svg.line;
+const svgOf = (ic, style, size, weight, prefix) => {
+  let s = inner(ic, style);
+  if (prefix) s = s.replace(/gl-/g, prefix);
+  return `<svg ${ATTR} width="${size}" height="${size}" stroke-width="${weight}">${s}</svg>`;
+};
+const fileSvg = (ic, style) => `<svg ${ATTR.replace('viewBox', 'width="24" height="24" viewBox')} stroke-width="${st.weight}">${inner(ic, style)}</svg>`;
+const pascal = n => n.split('-').map(w => w[0].toUpperCase() + w.slice(1)).join('');
+const comp = (ic, style) => pascal(ic.name) + ({ line: '', solid: 'Solid', duotone: 'Duotone' })[ic.svg[style] ? style : 'line'] + 'Icon';
+const fmt = n => n.toLocaleString('en-US');
+const shortTags = t => { const a = t.split(', '); return a.length > 10 ? a.slice(0, 10).join(', ') + ` and ${a.length - 10} more` : a.join(', '); };
+
+// figures
+$('figs').innerHTML = [
+  ['Base drawings', STATS.base], ['With variants', STATS.names], ['SVG files', STATS.files], ['Categories', STATS.categories],
+].map(([k, v]) => `<div><dt>${k}</dt><dd>${fmt(v)}</dd></div>`).join('');
+$('links').innerHTML = LINKS.map(([n, u, d]) => `<li><a href="${u}" target="_blank" rel="noopener">${n}</a><p>${d}</p></li>`).join('');
+
+function visible() {
+  const q = st.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  return icons.filter(i => (st.vars || !i.base) && (st.cat === 'All' || i.cat === st.cat) && q.every(w => i.hay.includes(w)));
+}
+function renderCats() {
+  const pool = icons.filter(i => st.vars || !i.base);
+  const counts = { All: pool.length };
+  for (const i of pool) counts[i.cat] = (counts[i.cat] || 0) + 1;
+  $('cats').innerHTML = ['All', ...CATS].filter(c => counts[c]).map(c => `<button data-c="${c}" aria-pressed="${st.cat === c}">${c}<span>${counts[c]}</span></button>`).join('');
+}
+function renderGrid() {
+  const list = visible();
+  $('count').textContent = list.length ? `${fmt(list.length)} icon${list.length === 1 ? '' : 's'}${st.style !== 'line' ? ' · icons without a ' + st.style + ' form show in line' : ''}` : '';
+  $('grid').innerHTML = list.length ? list.map(i => `<button class="tile" role="option" data-n="${i.name}" aria-selected="${i.name === st.sel}" title="${i.name}">${svgOf(i, st.style, st.size, st.weight)}<span>${i.name}</span></button>`).join('')
+    : `<p class="empty">No icons match “${st.q.replace(/[&<>"']/g, '')}”. Try a broader word, or see the libraries listed below.</p>`;
+}
+function stageGrid() {
+  let g = '<rect x="0" y="0" width="24" height="24" fill="none" stroke="#3a2740" stroke-width=".06"/>';
+  for (let k = 1; k < 24; k++) g += `<path d="M${k} 0V24M0 ${k}H24" stroke="${k % 4 ? '#2e1e34' : '#3f2b46'}" stroke-width=".05"/>`;
+  g += '<rect x="1" y="1" width="22" height="22" fill="none" stroke="#8f7aa8" stroke-width=".06" stroke-dasharray=".3 .3"/>';
+  g += '<circle cx="12" cy="12" r="10" fill="none" stroke="#5a4466" stroke-width=".06"/><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="#5a4466" stroke-width=".06"/>';
+  return g;
+}
+const GRID = stageGrid();
+function renderInsp() {
+  const ic = byName.get(st.sel);
+  if (!ic) return;
+  $('stage').innerHTML = GRID + `<svg class="glyph" x="0" y="0" width="24" height="24" ${ATTR.replace(/^xmlns="[^"]+" /, '')} stroke-width="${st.weight}">${inner(ic, st.style).replace(/gl-/g, 'gi-')}</svg>`;
+  $('iName').textContent = ic.name;
+  const forms = ['line', 'solid', 'duotone'].filter(s => ic.svg[s]);
+  $('iMeta').textContent = `${ic.cat} · ${forms.join(', ')}${ic.tags ? ' · ' + shortTags(ic.tags) : ''}`;
+  const root = ic.base || ic.name;
+  const fam = icons.filter(i => i.name === root || i.base === root);
+  $('vars').innerHTML = fam.length > 1 ? fam.map(i => `<button data-n="${i.name}" aria-pressed="${i.name === ic.name}" title="${i.name}" aria-label="${i.name}">${svgOf(i, st.style, 22, st.weight, 'gv-' + i.name + '-')}</button>`).join('') : '';
+  $('vars').hidden = fam.length < 2;
+  $('code').textContent = `import { ${comp(ic, st.style)} } from 'gridline-icons/react';\n\n<${comp(ic, st.style)} size={24} strokeWidth={${st.weight}} />`;
+}
+function all() { renderCats(); renderGrid(); renderInsp(); save(); }
+
+function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 1400); }
+async function copy(text, what) {
+  try { await navigator.clipboard.writeText(text); toast(`Copied ${what}`); }
+  catch (e) { const a = document.createElement('textarea'); a.value = text; document.body.append(a); a.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e2) {} a.remove(); toast(ok ? `Copied ${what}` : 'Copy was blocked here. Select the code below instead.'); }
+}
+
+function select(name, scroll) {
+  st.sel = name;
+  for (const t of $('grid').querySelectorAll('.tile')) t.setAttribute('aria-selected', t.dataset.n === name);
+  renderInsp(); save();
+  if (scroll && matchMedia('(max-width:900px)').matches) $('insp').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+}
+$('grid').addEventListener('click', e => { const t = e.target.closest('.tile'); if (t) select(t.dataset.n, true); });
+$('vars').addEventListener('click', e => { const b = e.target.closest('button'); if (b) select(b.dataset.n, false); });
+$('cats').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { st.cat = b.dataset.c; renderCats(); renderGrid(); } });
+$('q').addEventListener('input', e => { st.q = e.target.value; renderGrid(); });
+$('styles').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.style = b.dataset.s; for (const x of $('styles').children) x.setAttribute('aria-pressed', x === b); renderGrid(); renderInsp(); save(); });
+$('size').addEventListener('input', e => { st.size = +e.target.value; $('sizeOut').textContent = st.size + 'px'; renderGrid(); save(); });
+$('weight').addEventListener('input', e => { st.weight = +e.target.value; $('weightOut').textContent = st.weight; renderGrid(); renderInsp(); save(); });
+$('showVars').addEventListener('change', e => { st.vars = e.target.checked; all(); });
+$('cpSvg').addEventListener('click', () => { const ic = byName.get(st.sel); copy(fileSvg(ic, st.style), ic.name + '.svg'); });
+$('cpJsx').addEventListener('click', () => copy($('code').textContent, 'React snippet'));
+$('cpName').addEventListener('click', () => copy(st.sel, 'name'));
+document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== $('q')) { e.preventDefault(); $('q').focus(); } });
+
+// restore controls
+$('size').value = st.size; $('sizeOut').textContent = st.size + 'px';
+$('weight').value = st.weight; $('weightOut').textContent = st.weight;
+$('showVars').checked = st.vars;
+for (const x of $('styles').children) x.setAttribute('aria-pressed', x.dataset.s === st.style);
+all();
+}
+</script>
+</body>
+</html>

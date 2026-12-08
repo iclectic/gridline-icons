@@ -1,0 +1,17 @@
+{
+  "name": "gridline-icons",
+  "version": "0.1.0",
+  "description": "Free, open-source icons on a 24px grid in line, solid and duotone.",
+  "license": "MIT",
+  "type": "module",
+  "files": ["dist"],
+  "exports": {
+    "./react": { "types": "./dist/react/index.d.ts", "import": "./dist/react/index.mjs" },
+    "./icons.json": "./dist/icons.json",
+    "./svg/*": "./dist/svg/*"
+  },
+  "sideEffects": false,
+  "peerDependencies": { "react": ">=18" },
+  "peerDependenciesMeta": { "react": { "optional": true } },
+  "scripts": { "build": "node scripts/build.mjs" }
+}
